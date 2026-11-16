@@ -41,16 +41,15 @@
 </div>
 <p style="margin: 0; font-size: 14px; color: #cfcfcf">Version 0.6.1, 57 MB. Free, source code on GitHub.</p>
 </div>
-<a class="ew-play" href="../assets/video/dynatones-film.mp4" data-video="DynaTones film" style="flex: 1 1 520px; min-width: 0; position: relative; display: block; border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,.14); text-decoration: none">
-<img src="../assets/video/dynatones-film.jpg" alt="" width="1920" height="1080" style="display: block; width: 100%; height: auto">
+<a class="ew-play" href="#tutorial" data-tutorial style="flex: 1 1 520px; min-width: 0; position: relative; display: block; border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,.14); text-decoration: none">
+<img src="../assets/img/dynatones-dark.png" alt="DynaTones in dark color mode" width="1600" height="1176" style="display: block; width: 100%; height: auto">
 <span style="position: absolute; inset: 0; background: rgba(0,0,0,.42); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px">
 <span class="ew-play-dot" style="width: 76px; height: 76px; border-radius: 50%; background: linear-gradient(135deg, #ffd43b, #ff6b6b, #7048e8); display: flex; align-items: center; justify-content: center; transition: transform .15s">
 <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5.5v13l11-6.5z"></path></svg>
 </span>
-<span style="font-size: 16px; font-weight: 600; color: #ffffff">Watch the film, 1:44</span>
+<span style="font-size: 16px; font-weight: 600; color: #ffffff">Watch the tutorial, 5:40</span>
 </span>
 </a>
-<p style="margin: 0; font-size: 14px"><a class="ew-hero-link" href="#tutorial">Or the full hands-on tutorial, 5:40</a></p>
 </section>
 </header>
 <div aria-hidden="true" style="height: 3px; background: linear-gradient(90deg, #ffd43b, #ff6b6b, #7048e8)"></div>
@@ -246,6 +245,16 @@ document.querySelectorAll('button[data-kapitel]').forEach(function (b) {
     var los = function () { v.currentTime = t; v.play().catch(function () {}); };
     if (v.readyState >= 1) { los(); } else { v.addEventListener('loadedmetadata', los, { once: true }); }
     box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+});
+document.querySelectorAll('a[data-tutorial]').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var box = document.getElementById('tutorial-film');
+    var l = box.querySelector('a[data-video]');
+    var v = l ? ewFilm(l) : box.querySelector('video');
+    document.getElementById('tutorial').scrollIntoView({ behavior: 'smooth' });
+    v.play().catch(function () {});
   });
 });
 </script>
