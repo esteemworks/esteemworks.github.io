@@ -50,6 +50,7 @@
 <span style="font-size: 16px; font-weight: 600; color: #ffffff">Watch the film, 1:44</span>
 </span>
 </a>
+<p style="margin: 0; font-size: 14px"><a class="ew-hero-link" href="#tutorial">Or the full hands-on tutorial, 5:40</a></p>
 </section>
 </header>
 <div aria-hidden="true" style="height: 3px; background: linear-gradient(90deg, #ffd43b, #ff6b6b, #7048e8)"></div>
@@ -110,6 +111,40 @@
 <p style="margin: 0; color: var(--Text3)">Install per device for all users, silently or from the setup. Settings can be fixed through Group Policy or Intune with ADMX templates, or given as defaults users can change. Updates then stay in the hands of your IT. <a href="https://github.com/esteemworks/DynaTones/blob/main/docs/ADMIN.md">Guide for admins</a></p>
 </div>
 <p role="note" style="margin: 0; padding: 12px 14px; border-radius: 8px; background: var(--WarnBg); color: var(--WarnText); font-size: 14px">The setup is not signed yet. Windows SmartScreen may warn about an unknown publisher: choose More info, then Run anyway.</p>
+</div>
+</section>
+
+<section id="tutorial" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 40px; display: flex; flex-direction: column; gap: 28px; scroll-margin-top: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 46em">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; color: var(--Text1)">Hands-on tutorial</h2>
+<p style="margin: 0; color: var(--Text3)">Under six minutes from the setup to your own photos as a package, on a fresh Windows 11. Pick a chapter to jump straight to it.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 40px">
+<div id="tutorial-film" style="flex: 2 1 560px; min-width: 0">
+<a class="ew-play" href="../assets/video/dynatones-tutorial.mp4" data-video="DynaTones hands-on tutorial" data-track="../assets/video/dynatones-tutorial.en.vtt" style="position: relative; display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--Line); text-decoration: none">
+<img src="../assets/video/dynatones-tutorial.jpg" alt="" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: auto">
+<span style="position: absolute; inset: 0; background: rgba(0,0,0,.42); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px">
+<span class="ew-play-dot" style="width: 76px; height: 76px; border-radius: 50%; background: linear-gradient(135deg, #ffd43b, #ff6b6b, #7048e8); display: flex; align-items: center; justify-content: center; transition: transform .15s">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5.5v13l11-6.5z"></path></svg>
+</span>
+<span style="font-size: 16px; font-weight: 600; color: #ffffff">Watch the tutorial, 5:40</span>
+</span>
+</a>
+</div>
+<nav aria-label="Tutorial chapters" style="flex: 1 1 260px; min-width: 0">
+<p style="margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Chapters</p>
+<ol class="ew-kapitel" style="list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--Line)">
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="0" data-ziel="tutorial-film"><span>0:00</span>Intro</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="21" data-ziel="tutorial-film"><span>0:21</span>Why I built it</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="55" data-ziel="tutorial-film"><span>0:55</span>Install and first start</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="133" data-ziel="tutorial-film"><span>2:13</span>Reading “The day”</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="180" data-ziel="tutorial-film"><span>3:00</span>Background settings</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="209" data-ziel="tutorial-film"><span>3:29</span>Color mode</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="241" data-ziel="tutorial-film"><span>4:01</span>Packages: gallery and your own</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="289" data-ziel="tutorial-film"><span>4:49</span>Profiles</button></li>
+<li style="border-bottom: 1px solid var(--Line)"><button type="button" data-kapitel="319" data-ziel="tutorial-film"><span>5:19</span>Wrap-up</button></li>
+</ol>
+</nav>
 </div>
 </section>
 
@@ -178,18 +213,39 @@
 
 </div>
 <script>
+function ewFilm(a) {
+  var v = document.createElement('video');
+  v.src = a.getAttribute('href');
+  v.poster = a.querySelector('img').getAttribute('src');
+  v.controls = true; v.playsInline = true; v.preload = 'auto';
+  v.setAttribute('aria-label', a.getAttribute('data-video'));
+  var spur = a.getAttribute('data-track');
+  if (spur) {
+    var t = document.createElement('track');
+    t.kind = 'subtitles'; t.srclang = 'en'; t.label = 'English'; t.src = spur;
+    if (a.hasAttribute('data-track-default')) { t.default = true; }
+    v.appendChild(t);
+  }
+  v.style.cssText = 'display:block;width:100%;height:auto;aspect-ratio:16/9;min-width:0;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:#000';
+  if (a.style.flex) { v.style.flex = a.style.flex; }
+  a.replaceWith(v);
+  return v;
+}
 document.querySelectorAll('a[data-video]').forEach(function (a) {
   a.addEventListener('click', function (e) {
     e.preventDefault();
-    var v = document.createElement('video');
-    v.src = a.getAttribute('href');
-    v.poster = a.querySelector('img').getAttribute('src');
-    v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'auto';
-    v.setAttribute('aria-label', a.getAttribute('data-video'));
-    v.style.cssText = 'display:block;width:100%;height:auto;aspect-ratio:16/9;min-width:0;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:#000';
-    if (a.style.flex) { v.style.flex = a.style.flex; }
-    a.replaceWith(v);
-    v.play().catch(function () {});
+    ewFilm(a).play().catch(function () {});
+  });
+});
+document.querySelectorAll('button[data-kapitel]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var box = document.getElementById(b.getAttribute('data-ziel'));
+    var a = box.querySelector('a[data-video]');
+    var v = a ? ewFilm(a) : box.querySelector('video');
+    var t = parseFloat(b.getAttribute('data-kapitel'));
+    var los = function () { v.currentTime = t; v.play().catch(function () {}); };
+    if (v.readyState >= 1) { los(); } else { v.addEventListener('loadedmetadata', los, { once: true }); }
+    box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 });
 </script>

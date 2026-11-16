@@ -1,0 +1,591 @@
+WEBVTT
+
+1
+00:00:00.150 --> 00:00:02.000
+This is how my PC starts now.
+
+2
+00:00:02.310 --> 00:00:04.940
+One app after another, in
+the order I picked.
+
+3
+00:00:05.390 --> 00:00:08.720
+And here you can see when each one
+started after I signed in.
+
+4
+00:00:09.013 --> 00:00:12.483
+Hey everyone, this is StartQueue,
+a small free app I made.
+
+5
+00:00:12.773 --> 00:00:16.293
+I'll show you how it works, profiles,
+and how your apps can be ready
+
+6
+00:00:16.333 --> 00:00:17.883
+before you even sit down.
+
+7
+00:00:21.468 --> 00:00:24.968
+Quick background. My PC's a few
+years old, and after
+
+8
+00:00:25.008 --> 00:00:28.438
+signing in, it took minutes
+until I could work.
+
+9
+00:00:28.808 --> 00:00:32.328
+Apps popping up one after
+another, windows I never asked
+
+10
+00:00:32.368 --> 00:00:32.738
+for.
+
+11
+00:00:33.159 --> 00:00:34.569
+And the one app I needed first?
+
+12
+00:00:34.999 --> 00:00:37.529
+Of course, that one always came last.
+
+13
+00:00:38.099 --> 00:00:39.829
+Let's see what Windows has to offer.
+
+14
+00:00:40.199 --> 00:00:41.129
+I'll open the settings.
+
+15
+00:00:42.916 --> 00:00:45.946
+Under apps, there's
+startup, and that's it.
+
+16
+00:00:46.376 --> 00:00:48.766
+Each app gets a switch, on or off.
+
+17
+00:00:49.096 --> 00:00:52.066
+No order, no delay, and I
+never really got why.
+
+18
+00:00:52.231 --> 00:00:55.461
+I couldn't find a tool I liked,
+so I built one myself.
+
+19
+00:00:55.761 --> 00:00:59.391
+On my PC, startup went from
+several minutes to about one.
+
+20
+00:00:59.701 --> 00:01:03.231
+Old hardware won't get faster, but the
+apps I need are there first.
+
+21
+00:01:03.531 --> 00:01:05.001
+Okay, let's install it.
+
+22
+00:01:08.369 --> 00:01:09.879
+You can get the setup from GitHub.
+
+23
+00:01:10.409 --> 00:01:11.459
+I'll double-click it.
+
+24
+00:01:11.962 --> 00:01:14.012
+There's just one question during setup.
+
+25
+00:01:14.322 --> 00:01:18.012
+Basic works without admin rights,
+and full needs them once.
+
+26
+00:01:18.648 --> 00:01:22.278
+Basic handles your own autostart,
+which is where most apps are.
+
+27
+00:01:22.668 --> 00:01:26.298
+Full adds entries for all users,
+apps that run as admin,
+
+28
+00:01:26.588 --> 00:01:29.038
+and the prepared start, which
+I'll show you later.
+
+29
+00:01:29.484 --> 00:01:32.744
+I want all of that, so I'll
+pick full, and hit
+
+30
+00:01:32.784 --> 00:01:33.294
+install.
+
+31
+00:01:33.800 --> 00:01:37.330
+Windows asks once, and it
+says unknown publisher,
+
+32
+00:01:37.560 --> 00:01:39.570
+because right now the app isn't signed.
+
+33
+00:01:39.870 --> 00:01:43.390
+It's a hobby project and signing
+costs money, but maybe I'll
+
+34
+00:01:43.430 --> 00:01:44.540
+sort that out in the future.
+
+35
+00:01:44.890 --> 00:01:46.080
+For now, yes.
+
+36
+00:01:47.456 --> 00:01:50.306
+And done. StartQueue opens right away.
+
+37
+00:01:53.762 --> 00:01:57.072
+On the first start, StartQueue
+hasn't changed anything yet.
+
+38
+00:01:57.302 --> 00:01:58.932
+It just shows you what it found.
+
+39
+00:02:00.883 --> 00:02:04.363
+On the next page, every ticked
+app gets taken over, so
+
+40
+00:02:04.403 --> 00:02:06.593
+StartQueue starts it instead of Windows.
+
+41
+00:02:07.123 --> 00:02:09.293
+I'll leave PowerToys with Windows for now.
+
+42
+00:02:10.906 --> 00:02:14.206
+And over here, you pick what happens
+when an app adds itself back
+
+43
+00:02:14.246 --> 00:02:16.906
+later, which apps love to
+do after updates.
+
+44
+00:02:16.946 --> 00:02:20.466
+StartQueue can take it over
+again, take it over but leave
+
+45
+00:02:20.506 --> 00:02:22.416
+it off, or just let you know.
+
+46
+00:02:22.706 --> 00:02:23.796
+I'll keep the first one.
+
+47
+00:02:24.896 --> 00:02:28.256
+Then next, there's a short
+summary, and now I'll switch
+
+48
+00:02:28.296 --> 00:02:29.466
+StartQueue on.
+
+49
+00:02:33.742 --> 00:02:35.512
+Alright, this is the main list.
+
+50
+00:02:35.762 --> 00:02:38.212
+Top to bottom is the order
+your apps start in.
+
+51
+00:02:38.542 --> 00:02:41.902
+It doesn't matter where an app
+registered itself, it all ends up
+
+52
+00:02:41.942 --> 00:02:42.752
+right here.
+
+53
+00:02:43.169 --> 00:02:46.049
+VS Code isn't in the list
+yet, so let's add it.
+
+54
+00:02:46.089 --> 00:02:49.569
+StartQueue suggests apps you
+use a lot, and there
+
+55
+00:02:49.609 --> 00:02:51.879
+it is. One click here, and I'm done.
+
+56
+00:02:52.315 --> 00:02:54.585
+Changing the order is just drag and drop.
+
+57
+00:02:54.995 --> 00:02:58.625
+I don't need Discord right away, so
+I'll drag it down below Edge.
+
+58
+00:03:00.683 --> 00:03:02.653
+Click an app, and you get its settings.
+
+59
+00:03:03.203 --> 00:03:06.133
+A delay holds it back, and
+everything after it too.
+
+60
+00:03:06.563 --> 00:03:08.543
+VS Code is pretty heavy, so...
+
+61
+00:03:08.583 --> 00:03:09.893
+ten seconds.
+
+62
+00:03:11.797 --> 00:03:13.947
+Wait until it runs is a bit different.
+
+63
+00:03:14.247 --> 00:03:17.787
+The next app waits until this one is
+actually up and running, which
+
+64
+00:03:17.827 --> 00:03:20.097
+is handy for a VPN or a sync tool.
+
+65
+00:03:20.585 --> 00:03:24.025
+With window at sign-in, you
+choose how an app shows up: a
+
+66
+00:03:24.065 --> 00:03:27.195
+regular window, minimized, or
+straight to the tray.
+
+67
+00:03:27.545 --> 00:03:28.795
+I'll go with minimized.
+
+68
+00:03:28.936 --> 00:03:32.236
+Further down, there are your own
+start parameters, and
+
+69
+00:03:32.276 --> 00:03:35.656
+run as admin without the UAC
+prompt, which needs the
+
+70
+00:03:35.696 --> 00:03:36.446
+full setup.
+
+71
+00:03:36.948 --> 00:03:40.578
+And after every sign-in, the list
+shows when each app started.
+
+72
+00:03:40.928 --> 00:03:42.158
+I just like those numbers.
+
+73
+00:03:44.699 --> 00:03:47.589
+Now, profiles. I'll add one for work.
+
+74
+00:03:48.039 --> 00:03:51.439
+I'll call it Work, it's for
+Monday to Friday, from
+
+75
+00:03:51.479 --> 00:03:54.049
+eight to six, and it gets its own color.
+
+76
+00:03:54.379 --> 00:03:55.829
+The whole window takes it on.
+
+77
+00:03:56.139 --> 00:03:56.789
+Then save.
+
+78
+00:03:57.322 --> 00:04:00.112
+While Work is active, Discord stays off.
+
+79
+00:04:00.642 --> 00:04:02.052
+Then one for the weekend.
+
+80
+00:04:02.582 --> 00:04:05.882
+Weekend, on Saturday and
+Sunday, all day, and
+
+81
+00:04:05.922 --> 00:04:09.372
+save. And on weekends, VS Code stays off.
+
+82
+00:04:09.434 --> 00:04:12.824
+If two profiles overlap, the
+one further left wins.
+
+83
+00:04:13.234 --> 00:04:16.494
+And if no profile applies, every
+app just uses its own
+
+84
+00:04:16.534 --> 00:04:16.984
+switch.
+
+85
+00:04:18.373 --> 00:04:21.464
+You can also pause a profile,
+like an out-of-office.
+
+86
+00:04:21.654 --> 00:04:25.084
+And in the profile itself, you can
+share it with DynaTones,
+
+87
+00:04:25.154 --> 00:04:26.924
+my wallpaper app. Save.
+
+88
+00:04:31.510 --> 00:04:34.250
+Next tab, Windows autostart.
+
+89
+00:04:34.000 --> 00:04:36.990
+That's everything Windows
+still starts by itself.
+
+90
+00:04:37.290 --> 00:04:40.790
+At the top are the usual entries, like
+PowerToys, which I left with
+
+91
+00:04:40.830 --> 00:04:43.800
+Windows earlier. One click,
+and it's taken over.
+
+92
+00:04:45.592 --> 00:04:49.112
+Below that are scheduled tasks at
+sign-in, where lots of apps
+
+93
+00:04:49.152 --> 00:04:50.832
+hide their autostart.
+
+94
+00:04:50.722 --> 00:04:53.492
+Taking one over just switches
+off its sign-in start.
+
+95
+00:04:53.902 --> 00:04:57.072
+Sign-in only means it doesn't
+run at any other time.
+
+96
+00:04:57.218 --> 00:05:00.708
+Anything you take over can go back
+exactly where it came from,
+
+97
+00:05:00.778 --> 00:05:03.268
+and uninstalling does that for everything.
+
+98
+00:05:05.534 --> 00:05:09.104
+Now let's say an update puts VLC
+back into the autostart...
+
+99
+00:05:09.594 --> 00:05:13.144
+there it is. StartQueue caught it
+right away and marked it new.
+
+100
+00:05:18.404 --> 00:05:19.704
+Services are a bit different.
+
+101
+00:05:19.744 --> 00:05:23.374
+StartQueue doesn't take these
+over, it's just a shortcut
+
+102
+00:05:23.464 --> 00:05:25.094
+so you can change them while you're here.
+
+103
+00:05:25.259 --> 00:05:28.769
+You search for one, change the
+startup type, and that's it.
+
+104
+00:05:30.816 --> 00:05:33.726
+Last one, and honestly, my favorite.
+
+105
+00:05:34.236 --> 00:05:35.266
+Prepared apps.
+
+106
+00:05:36.373 --> 00:05:39.653
+When Windows installs updates, it
+can sign you in by itself
+
+107
+00:05:39.693 --> 00:05:41.253
+and lock the screen right away.
+
+108
+00:05:41.293 --> 00:05:43.223
+StartQueue uses that.
+
+109
+00:05:43.423 --> 00:05:46.623
+Shut down with prepare apps, and
+next time, your apps start
+
+110
+00:05:46.663 --> 00:05:49.313
+behind the lock screen, so
+they're ready when you unlock.
+
+111
+00:05:49.836 --> 00:05:53.246
+I'll open the settings, go down
+to startup at sign-in,
+
+112
+00:05:53.476 --> 00:05:55.886
+and there's prepare apps
+when switching on.
+
+113
+00:05:56.256 --> 00:05:59.866
+I'll set that up. It shows what it's
+going to change, and I confirm.
+
+114
+00:06:00.416 --> 00:06:02.966
+With the full setup, Windows
+doesn't even ask.
+
+115
+00:06:03.082 --> 00:06:06.322
+Your PC is signed in, but locked,
+so you still need your
+
+116
+00:06:06.362 --> 00:06:07.632
+PIN or Windows Hello.
+
+117
+00:06:07.932 --> 00:06:11.152
+If a work PC blocks the
+automatic sign-in, StartQueue
+
+118
+00:06:11.192 --> 00:06:12.882
+tells you and leaves it alone.
+
+119
+00:06:14.110 --> 00:06:17.410
+To use it, there's the power button
+up here, and it tells you
+
+120
+00:06:17.450 --> 00:06:18.720
+exactly what'll happen.
+
+121
+00:06:19.130 --> 00:06:22.670
+This time I'll cancel and just do a
+regular restart, so we can see the
+
+122
+00:06:22.710 --> 00:06:23.440
+start times.
+
+123
+00:06:28.317 --> 00:06:31.817
+We're back. I'll open StartQueue
+from the tray, and...
+
+124
+00:06:31.857 --> 00:06:34.607
+there are the start times
+from this sign-in.
+
+125
+00:06:34.702 --> 00:06:36.042
+And that's StartQueue.
+
+126
+00:06:36.082 --> 00:06:39.362
+Your apps in your order, profiles if
+you need them, and everything
+
+127
+00:06:39.402 --> 00:06:41.052
+can go back to Windows anytime.
+
+128
+00:06:41.352 --> 00:06:44.792
+It's free, link's in the description,
+and there's a video on DynaTones
+
+129
+00:06:44.832 --> 00:06:45.262
+too.
+
+130
+00:06:45.781 --> 00:06:49.291
+That's it from me. Thanks for
+watching, and see you next time.

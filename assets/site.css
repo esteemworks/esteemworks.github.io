@@ -27,3 +27,7 @@ a:hover{color:var(--Text1)}
 .ew-legal ul{padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .ew-legal address{font-style:normal;color:var(--Text3)}
 .ew-ph{font-family:Consolas,ui-monospace,monospace;font-size:.95em;color:var(--Text1);background:var(--WarnBg);padding:0 4px;border-radius:4px}
+.ew-kapitel button{all:unset;box-sizing:border-box;display:flex;align-items:baseline;gap:14px;width:100%;min-height:44px;padding:11px 4px;cursor:pointer;color:var(--Text2);font-size:15px;line-height:1.4}
+.ew-kapitel button:hover{color:var(--Accent)}
+.ew-kapitel button:focus-visible{outline:2px solid var(--Focus);outline-offset:2px;border-radius:6px}
+.ew-kapitel span{flex:0 0 3.2em;color:var(--Text4);font-variant-numeric:tabular-nums}
