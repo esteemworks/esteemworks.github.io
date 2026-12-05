@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generated": "2026-12-05T12:32:21Z",
+  "tags": [
+    "android-tv",
+    "google-tv",
+    "fire-tv",
+    "android-automotive",
+    "android-phone",
+    "android-tablet",
+    "windows"
+  ],
+  "catalogs": {
+    "android": "android.json",
+    "windows": "windows.json"
+  }
+}
