@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-05T22:36:07Z",
+  "generated": "2026-12-05T23:56:33Z",
   "apps": [
     {
       "id": "andito",
@@ -62,9 +62,9 @@
       "repository": "esteemworks/app-manager",
       "releases": {
         "stable": {
-          "version": "0.1.1",
+          "version": "0.1.2",
           "released": "2026-12-05",
-          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.1",
+          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.2",
           "builds": [
             {
               "tags": [
@@ -72,23 +72,23 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.apps",
-              "versionCode": 2,
+              "versionCode": 3,
               "minSdk": 28,
               "certificateSha256": "e935c07eec4d13b6882dc5a45ece89a79dbd16cdb233fc4d832ee8f079312690",
               "replaces": [],
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.1/EsteemWorks-0.1.1.apk",
-                  "sha256": "03a4c51f5b96131e01d0af9bfe240b97843412444b94bb43082109732d601a53",
-                  "size": 2403839
+                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.2/EsteemWorks-0.1.2.apk",
+                  "sha256": "fafbd250771341da58797c9e562f194e7fc2bd0d830188e0b6a1bfae88c28d4e",
+                  "size": 2406607
                 }
               ],
-              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.1/EsteemWorks-banner.png"
+              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.2/EsteemWorks-banner.png"
             }
           ],
           "notes": {
-            "en": "- An Android TV with the old home screen (such as a Grundig with Android 11) is no longer taken for a Google TV\n- The last row of tiles and the last row of a page keep a margin to the panel's edge when the list scrolls to them\n- Says before the download when the TV has too little room, in megabytes, instead of failing late with Android's words\n- German: the setting for pre-releases reads clearer"
+            "en": "- Installs an app even when an older copy with another key is still on the TV where it cannot be seen (for a hidden user, say): it is removed first, with Android's question, instead of the install failing\n- \"Reinstall from EsteemWorks\" removes a copy for every user, so a copy left elsewhere on the TV no longer blocks it\n- When Android still refuses an install for a copy with another key, it says so in words"
           }
         }
       }
