@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-05T14:13:12Z",
+  "generated": "2026-12-05T22:24:00Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.20.0",
+          "version": "0.20.1",
           "released": "2026-12-05",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.20.0",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.20.1",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 45,
+              "versionCode": 46,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.20.0/Andito-0.20.0.apk",
-                  "sha256": "80c9e8ea426209db0fc75a1131bf268539b1b65bf370ef75ea3d280ef6892410",
-                  "size": 3420435
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.20.1/Andito-0.20.1.apk",
+                  "sha256": "28d5a3727dbf7f20b16be1ddab9cb651484698af2424b10ed6c0d0fbb23b0f90",
+                  "size": 3426615
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.20.0/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.20.1/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- The app has its name: Andito Launcher, app id `io.github.esteemworks.andito`, part of EsteemWorks. It installs beside TV Home (`local.tvhome`), which it replaces; favorites and settings do not come along by themselves\n- About after the family's standard: version, updates, the family's app manager, setup, privacy, licenses and the EsteemWorks wordmark\n- Updates from GitHub: once a day Andito asks for its newest release (switchable under About). An update is checked against its SHA-256 and Andito's signing key before Android installs it\n- \"Get EsteemWorks\" installs the family's app manager. Once it is on the TV, it installs Andito's updates and About opens it\n- Own pictures are read from a folder named `Andito`; a folder `TV Home` still counts\n- Releases are signed with Andito's own key and built by GitHub Actions\n- Its own banner and icon: a hallway of paper arches at night, the evening at its end\n- Tells the family's other apps its colors (read only, `io.github.esteemworks.andito.look`), so Laterna can look like the home screen\n- English and German, after the TV's language"
+            "en": "- Long lists show where you are: a thin track with a light grip at the right edge of the glass, in all apps and in the settings. It appears while the list moves and fades out after a second; a list that fits shows none. As in Laterna, after the family's TV stylesheet\n- A look at the TV's own home screen from the settings (\"Open once\") now ends for good when another app comes up. Before, after an update or a restart of Andito's service, Home could lead once more to the TV's own home screen, until an app was opened\n- After an update, Andito comes back by itself if it was on the screen. Android shows its own home screen while an app is updated, and Home used to stay there until an app was opened\n- Lisboa: the two gulls climb out of the picture at its top edge, rather than vanishing in the middle of the sky. The cats stand out from the houses behind them: a soft halo, dark around the tomcat and light around the black cat, more light along their outline, and the tomcat in a lighter grey of his own"
           }
         }
       }
@@ -62,9 +62,9 @@
       "repository": "esteemworks/app-manager",
       "releases": {
         "stable": {
-          "version": "0.1.0",
+          "version": "0.1.1",
           "released": "2026-12-05",
-          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.0",
+          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.1",
           "builds": [
             {
               "tags": [
@@ -72,23 +72,23 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.apps",
-              "versionCode": 1,
+              "versionCode": 2,
               "minSdk": 28,
               "certificateSha256": "e935c07eec4d13b6882dc5a45ece89a79dbd16cdb233fc4d832ee8f079312690",
               "replaces": [],
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.0/EsteemWorks-0.1.0.apk",
-                  "sha256": "659ee04e451ea17b418005824eb7fa102da6d208bfe9836e11c717a9c5104657",
-                  "size": 2402551
+                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.1/EsteemWorks-0.1.1.apk",
+                  "sha256": "03a4c51f5b96131e01d0af9bfe240b97843412444b94bb43082109732d601a53",
+                  "size": 2403839
                 }
               ],
-              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.0/EsteemWorks-banner.png"
+              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.1/EsteemWorks-banner.png"
             }
           ],
           "notes": {
-            "en": "- First version: the family's apps on this device and those that could be, from the catalog on GitHub\n- Install, update, open and uninstall; each app's page shows what is new and where its source code is\n- Checks every download against its SHA-256 and the app's signing key before Android installs it\n- Updates apps it installed itself once a day without a question (Android 12 and later), switchable under Settings\n- Recognises a copy from another source and offers to reinstall it from EsteemWorks\n- Moves an app from its old id to the family's id (such as TV Home to Andito Launcher)\n- Pre-releases on request, the kind of device by hand, English and German"
+            "en": "- An Android TV with the old home screen (such as a Grundig with Android 11) is no longer taken for a Google TV\n- The last row of tiles and the last row of a page keep a margin to the panel's edge when the list scrolls to them\n- Says before the download when the TV has too little room, in megabytes, instead of failing late with Android's words\n- German: the setting for pre-releases reads clearer"
           }
         }
       }
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.1",
+          "version": "32.87.2",
           "released": "2026-12-05",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.1",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.2",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247701,
+              "versionCode": 247702,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.1/Laterna-32.87.1-armeabi-v7a.apk",
-                  "sha256": "8b111993f7f46562886ff947177472ae79cdcfd3c31ef1f0ed346bfcb65dfcb9",
-                  "size": 65862228
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.2/Laterna-32.87.2-armeabi-v7a.apk",
+                  "sha256": "4a7c64c7f2b98a835f19102d94595e485a4da0e26040e73e3dbaf440b99e0f08",
+                  "size": 65866368
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.1/Laterna-32.87.1-arm64-v8a.apk",
-                  "sha256": "12e9b9a1323aefd8ef9e6ccb1596afc1ca03fffd32ab91023b7c2cd61c46e92f",
-                  "size": 76479248
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.2/Laterna-32.87.2-arm64-v8a.apk",
+                  "sha256": "be6b8a50ce979623f2f2f5fda027c0f70799fd34104efbc2c50049866492f7c5",
+                  "size": 76483388
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.1/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.2/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "The first version of Laterna.\n\n- The look of Andito on every screen: a night scene, frosted glass, soft shadows, one focus, Bricolage Grotesque\n- A rail on the left that grows into the menu; sections switch on OK\n- A calmer first menu on a fresh install: Home, Subscriptions, History, Playlists, Channels and Music; the other sections can be switched on under Settings, Sections\n- The menu opens and closes more smoothly, and the scene holds still while the remote is in use\n- Search as a page in the glass: the field on top, suggestions and results below it\n- Player: a floating dock of glass over the picture, the bar over the full width, eleven buttons and the rest under More, an info line of channel, views and date\n- Suggestions under the player work again, and SponsorBlock segments carry the SponsorBlock logo and their own colors\n- Settings: a section \"Laterna\" with accent, background and motion; a new accent shows at once, without a restart\n- Backgrounds drawn in code: a lantern terrace by default, and a magic lantern show\n- A clearer focus on cards: a white ring and the accent as a glow under the card\n- The signed-out Home opens with the focus on Sign in\n- Sign-in and \"Add device\" with the scene behind two glass sheets and the QR code on a white card\n- About page naming SmartTube as the base; made with AI\n- Own icon, banner and start window\n- Light accents keep white symbols at 3:1 contrast\n- Android 9 or later"
+            "en": "- Signed in, the menu shows the account's name beside its picture, not \"Sign in\"\n- The account row lights up only while it has the focus\n- OK on the account opens the account dialog: another account, add an account, or none; it no longer switches straight to the next account"
           }
         }
       }
