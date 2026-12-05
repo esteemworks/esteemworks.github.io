@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-05T14:09:04Z",
+  "generated": "2026-12-05T14:13:12Z",
   "apps": [
     {
       "id": "andito",
@@ -36,7 +36,7 @@
                 {
                   "abi": "universal",
                   "url": "https://github.com/esteemworks/andito/releases/download/v0.20.0/Andito-0.20.0.apk",
-                  "sha256": "32f3a8bcc4317b931a0dfddec6f76dd1c663fb312d1a3f091dddf2e8b03c5f67",
+                  "sha256": "80c9e8ea426209db0fc75a1131bf268539b1b65bf370ef75ea3d280ef6892410",
                   "size": 3420435
                 }
               ],
