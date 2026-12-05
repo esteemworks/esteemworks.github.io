@@ -1,6 +1,97 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-05T12:32:21Z",
-  "apps": []
+  "generated": "2026-12-05T13:05:01Z",
+  "apps": [
+    {
+      "id": "andito",
+      "name": {
+        "en": "Andito Launcher",
+        "de": "Andito Launcher"
+      },
+      "summary": {
+        "en": "A calm home screen for Android TV, with pictures that follow the day",
+        "de": "Ein ruhiger Startbildschirm für Android TV, mit Bildern, die dem Tag folgen"
+      },
+      "repository": "esteemworks/andito",
+      "releases": {
+        "stable": {
+          "version": "0.20.0",
+          "released": "2026-12-05",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.20.0",
+          "builds": [
+            {
+              "tags": [
+                "android-tv",
+                "google-tv"
+              ],
+              "package": "io.github.esteemworks.andito",
+              "versionCode": 45,
+              "minSdk": 28,
+              "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
+              "replaces": [
+                "local.tvhome"
+              ],
+              "files": [
+                {
+                  "abi": "universal",
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.20.0/Andito-0.20.0.apk",
+                  "sha256": "32f3a8bcc4317b931a0dfddec6f76dd1c663fb312d1a3f091dddf2e8b03c5f67",
+                  "size": 3420435
+                }
+              ],
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.20.0/Andito-banner.png"
+            }
+          ],
+          "notes": {
+            "en": "- The app has its name: Andito Launcher, app id `io.github.esteemworks.andito`, part of EsteemWorks. It installs beside TV Home (`local.tvhome`), which it replaces; favorites and settings do not come along by themselves\n- About after the family's standard: version, updates, the family's app manager, setup, privacy, licenses and the EsteemWorks wordmark\n- Updates from GitHub: once a day Andito asks for its newest release (switchable under About). An update is checked against its SHA-256 and Andito's signing key before Android installs it\n- \"Get EsteemWorks\" installs the family's app manager. Once it is on the TV, it installs Andito's updates and About opens it\n- Own pictures are read from a folder named `Andito`; a folder `TV Home` still counts\n- Releases are signed with Andito's own key and built by GitHub Actions\n- Its own banner and icon: a hallway of paper arches at night, the evening at its end\n- Tells the family's other apps its colors (read only, `io.github.esteemworks.andito.look`), so Laterna can look like the home screen\n- English and German, after the TV's language"
+          }
+        }
+      }
+    },
+    {
+      "id": "app-manager",
+      "name": {
+        "en": "EsteemWorks",
+        "de": "EsteemWorks"
+      },
+      "summary": {
+        "en": "Installs and updates the apps of the EsteemWorks family",
+        "de": "Installiert und aktualisiert die Apps der EsteemWorks-Familie"
+      },
+      "repository": "esteemworks/app-manager",
+      "releases": {
+        "stable": {
+          "version": "0.1.0",
+          "released": "2026-12-05",
+          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.0",
+          "builds": [
+            {
+              "tags": [
+                "android-tv",
+                "google-tv"
+              ],
+              "package": "io.github.esteemworks.apps",
+              "versionCode": 1,
+              "minSdk": 28,
+              "certificateSha256": "e935c07eec4d13b6882dc5a45ece89a79dbd16cdb233fc4d832ee8f079312690",
+              "replaces": [],
+              "files": [
+                {
+                  "abi": "universal",
+                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.0/EsteemWorks-0.1.0.apk",
+                  "sha256": "659ee04e451ea17b418005824eb7fa102da6d208bfe9836e11c717a9c5104657",
+                  "size": 2402551
+                }
+              ],
+              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.0/EsteemWorks-banner.png"
+            }
+          ],
+          "notes": {
+            "en": "- First version: the family's apps on this device and those that could be, from the catalog on GitHub\n- Install, update, open and uninstall; each app's page shows what is new and where its source code is\n- Checks every download against its SHA-256 and the app's signing key before Android installs it\n- Updates apps it installed itself once a day without a question (Android 12 and later), switchable under Settings\n- Recognises a copy from another source and offers to reinstall it from EsteemWorks\n- Moves an app from its old id to the family's id (such as TV Home to Andito Launcher)\n- Pre-releases on request, the kind of device by hand, English and German"
+          }
+        }
+      }
+    }
+  ]
 }
