@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-05T22:24:00Z",
+  "generated": "2026-12-05T22:36:07Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.20.1",
+          "version": "0.20.2",
           "released": "2026-12-05",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.20.1",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.20.2",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 46,
+              "versionCode": 47,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.20.1/Andito-0.20.1.apk",
-                  "sha256": "28d5a3727dbf7f20b16be1ddab9cb651484698af2424b10ed6c0d0fbb23b0f90",
-                  "size": 3426615
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.20.2/Andito-0.20.2.apk",
+                  "sha256": "63e07bf4f1724c028a8e6d6d31789a64afee2550715367addcb0b920b417e699",
+                  "size": 3426639
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.20.1/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.20.2/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- Long lists show where you are: a thin track with a light grip at the right edge of the glass, in all apps and in the settings. It appears while the list moves and fades out after a second; a list that fits shows none. As in Laterna, after the family's TV stylesheet\n- A look at the TV's own home screen from the settings (\"Open once\") now ends for good when another app comes up. Before, after an update or a restart of Andito's service, Home could lead once more to the TV's own home screen, until an app was opened\n- After an update, Andito comes back by itself if it was on the screen. Android shows its own home screen while an app is updated, and Home used to stay there until an app was opened\n- Lisboa: the two gulls climb out of the picture at its top edge, rather than vanishing in the middle of the sky. The cats stand out from the houses behind them: a soft halo, dark around the tomcat and light around the black cat, more light along their outline, and the tomcat in a lighter grey of his own"
+            "en": "- Lisboa: the grey tomcat is a light grey again, set off from the houses behind him. In 0.20.1 he came out lilac, in the tone of the walls"
           }
         }
       }
