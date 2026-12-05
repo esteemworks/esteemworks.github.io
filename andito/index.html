@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Andito Launcher: home screen for Android TV | EsteemWorks</title>
+<meta name="description" content="A free, calm home screen for Android TV and Google TV: your apps in your order, what you were watching, and pictures that follow the time of day.">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="ew" style="background: var(--Bg); color: var(--Text2); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; line-height: 1.55; min-height: 100vh">
+
+<header style="background: var(--HeroBg)">
+<nav class="ew-nav" aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="../index.html" aria-label="EsteemWorks home" style="display: flex; align-items: center"><img src="../assets/img/esteemworks-wordmark-ember-dark.svg" alt="EsteemWorks" width="187" height="30" style="height: 30px; width: auto; display: block"></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 600">
+<a href="../index.html#tv">All apps</a>
+<a href="#features">What it does</a>
+<a href="#setup">Set up</a>
+<a href="https://github.com/esteemworks/andito">Source code</a>
+<div role="group" aria-label="Language" style="display: inline-flex; border: 1px solid rgba(255,255,255,.24); border-radius: 6px; overflow: hidden; font-size: 13px">
+<a href="index.html" hreflang="en" lang="en" aria-current="true" style="padding: 4px 10px; background: rgba(255,255,255,.12); color: #ffffff">EN</a>
+<a href="../de/andito/index.html" hreflang="de" lang="de" style="padding: 4px 10px">DE</a>
+</div>
+</div>
+</nav>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 56px">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; align-items: center; gap: 18px">
+<img src="../assets/img/andito-icon.png" alt="" width="72" height="72" style="width: 72px; height: 72px">
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: clamp(38px, 4.4vw, 52px); line-height: 1; color: #ffffff">Andito Launcher</h1>
+</div>
+<p style="margin: 0; font-size: 18px; color: #cfcfcf; max-width: 32em">A calm home screen for Android TV and Google TV. Your apps in your order, what you were watching, and pictures drawn in code that follow the time of day.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="ew-btn ew-btn-primary" href="../android-tv/index.html">Get it with EsteemWorks</a>
+<a class="ew-btn ew-btn-hero" href="https://github.com/esteemworks/andito/releases/latest">APK on GitHub</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #cfcfcf">For Android 9 or later. Free and open source under the MIT license.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0">
+<div style="padding: 10px 10px 14px; background: #0d0d0d; border-radius: 14px; border: 1px solid rgba(255,255,255,.14)"><img src="../assets/img/andito-home.webp" alt="Andito on a TV: the time, the date, a picture of leaves in the light of noon and the favorites on a shelf of glass" width="1600" height="900" style="display: block; width: 100%; height: auto; border-radius: 6px"></div>
+</div>
+</section>
+</header>
+<div aria-hidden="true" style="height: 3px; background: linear-gradient(90deg, #ffbd85, #ff8f5e, #4451b8)"></div>
+
+<main>
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 80px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; color: var(--Text1)">What it does</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px">
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Favorites</h3>
+<p style="margin: 0; color: var(--Text3)">Your apps in your order. Hold OK on a tile for its menu, and arrange them with the arrows.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Continue watching</h3>
+<p style="margin: 0; color: var(--Text3)">What your apps report as begun, at most two per app. Hide an entry, or everything from its app.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Rows from your apps</h3>
+<p style="margin: 0; color: var(--Text3)">What each app offers for a home screen, in the order of your favorites. You decide which rows show.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Pictures of the day</h3>
+<p style="margin: 0; color: var(--Text3)">Sixteen pictures drawn in code, from Bloom to Lisboa, in the colors of morning, noon, evening and night. Or your own photos.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Fourteen clocks</h3>
+<p style="margin: 0; color: var(--Text3)">Stacked, in a line, in a chip of glass, or drawn by hand, from glass figures to an arc of the day.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Seventeen color worlds</h3>
+<p style="margin: 0; color: var(--Text3)">Light and dark by the hour, an accent, how much glass. The TV's inputs and settings are one press away.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #0a0e2c">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 56px">
+<div style="flex: 1 1 560px; min-width: 0"><img src="../assets/img/andito-banner.webp" alt="A hallway of paper arches at night, the evening at its end" width="1600" height="900" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 10px"></div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.12; color: #ffffff">Andito means hallway</h2>
+<p style="margin: 0; color: #d4d6ef">In Italian it is the hallway of a house, the way in. The home screen is the first thing you see when the TV comes on, so it stays quiet: at rest the shelf stands low and the picture has the screen.</p>
+</div>
+</div>
+</section>
+
+<section id="setup" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 80px; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; color: var(--Text1)">Set up with the remote</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px">
+<li style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 30px; line-height: 1; color: var(--Accent)">1</span><strong style="font-size: 18px; color: var(--Text1)">Rows from your apps</strong><span style="color: var(--Text3)">On first start Andito asks to read what your other apps offer.</span></li>
+<li style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 30px; line-height: 1; color: var(--Accent)">2</span><strong style="font-size: 18px; color: var(--Text1)">The home screen</strong><span style="color: var(--Text3)">A small accessibility service brings Andito to the front when the TV's own home screen appears. It reads no window content and takes no keys. Switch it off, and the TV is as before.</span></li>
+<li style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 30px; line-height: 1; color: var(--Accent)">3</span><strong style="font-size: 18px; color: var(--Text1)">Your own pictures</strong><span style="color: var(--Text3)">If you like: a folder named Andito under Pictures, on the TV or a USB stick.</span></li>
+</ol>
+</section>
+
+<section style="background: var(--Surface2); border-top: 1px solid var(--Line); border-bottom: 1px solid var(--Line)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 32px 56px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15; color: var(--Text1)">Nothing about you leaves the TV</h2>
+<p style="margin: 0; color: var(--Text3)">No account, no telemetry, no ads. Andito talks to GitHub only, to look for its updates, and that can be switched off. Made with AI.</p>
+</div>
+<div class="ew-faq" style="flex: 2 1 520px; min-width: 0; border-top: 1px solid var(--Line)">
+<details open style="border-bottom: 1px solid var(--Line)">
+<summary>Does it replace the home screen for good?</summary>
+<p style="margin: 0 0 18px; color: var(--Text3)">No. "Use as home screen" in its settings switches the service off at once, and after two starts that did not finish, Andito steps aside by itself.</p>
+</details>
+<details style="border-bottom: 1px solid var(--Line)">
+<summary>How does it stay up to date?</summary>
+<p style="margin: 0 0 18px; color: var(--Text3)">With EsteemWorks on the TV, the manager installs its updates. Alone, Andito looks for a new release once a day and checks it against its SHA-256 and signing key before it installs.</p>
+</details>
+<details style="border-bottom: 1px solid var(--Line)">
+<summary>I used TV Home before. What now?</summary>
+<p style="margin: 0 0 18px; color: var(--Text3)">TV Home was Andito's name before version 0.20.0. Andito installs beside it: switch off the service of TV Home, remove it, and set up Andito as above.</p>
+</details>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 24px">
+<a href="../laterna/index.html" style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--Text3)">
+<img src="../assets/img/laterna-icon.png" alt="" width="48" height="48" style="width: 48px; height: 48px; flex-shrink: 0">
+<span style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">More from EsteemWorks</span>
+<span style="font-size: 18px; font-weight: 700; color: var(--Text1)">Laterna</span>
+<span>SmartTube in a new look, with all of its features.</span>
+</span>
+</a>
+<a href="../android-tv/index.html" style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--Text3)">
+<img src="../assets/img/android-tv-icon.png" alt="" width="48" height="48" style="width: 48px; height: 48px; flex-shrink: 0">
+<span style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">More from EsteemWorks</span>
+<span style="font-size: 18px; font-weight: 700; color: var(--Text1)">EsteemWorks for Android TV</span>
+<span>Installs the EsteemWorks apps on your TV and keeps them up to date.</span>
+</span>
+</a>
+</section>
+</main>
+
+
+<footer class="ew-foot" style="background: var(--Footer); border-top: 1px solid var(--Line)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 40px; display: flex; flex-wrap: wrap; gap: 32px 64px; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 280px">
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/img/esteemworks-wordmark-ember-dark.svg"><img src="../assets/img/esteemworks-wordmark-ember-light.svg" alt="EsteemWorks" width="149" height="24" style="height: 24px; width: auto; display: block; align-self: flex-start"></picture>
+<p style="margin: 0; font-size: 14px; color: var(--Text4)">Free apps for Windows 11 and Android TV.</p>
+<p style="margin: 0; font-size: 14px; color: var(--Text4)">Their source code is open under the MIT license; the shared library inside the Windows apps is free to use with them, but not open source. Laterna is a fork of SmartTube by yuliskov, also under the MIT license, and is not affiliated with SmartTube, Google or YouTube.</p>
+<p style="margin: 0; font-size: 14px; color: var(--Text4)">No account and no telemetry: the apps connect to GitHub, for updates and the gallery of DynaTones. Laterna also connects to YouTube and the services SmartTube uses. This site sets no cookies.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Windows</p>
+<a href="../startqueue/index.html">StartQueue</a>
+<a href="../dynatones/index.html">DynaTones</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">TV</p>
+<a href="../andito/index.html">Andito Launcher</a>
+<a href="../laterna/index.html">Laterna</a>
+<a href="../android-tv/index.html">EsteemWorks for Android TV</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Project</p>
+<a href="https://github.com/esteemworks">GitHub</a>
+<a href="../index.html#organizations">For organizations</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Legal</p>
+<a href="../privacy/index.html">Privacy</a>
+<a href="../imprint/index.html">Imprint</a>
+<a href="https://github.com/esteemworks/StartQueue/blob/main/LICENSE">MIT license</a>
+</div>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px 32px; font-size: 13px; color: var(--Text4)">© 2026 Leon Tüpker. A hobby project, made with AI.</div>
+</footer>
+
+</div>
+</body>
+</html>

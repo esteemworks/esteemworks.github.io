@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>EsteemWorks für Android TV: die App-Verwaltung der Familie | EsteemWorks</title>
+<meta name="description" content="Installiert die EsteemWorks-Apps auf Android TV und Google TV und hält sie aktuell, jeder Download geprüft gegen Prüfsumme und Signaturschlüssel.">
+<link rel="icon" type="image/png" sizes="64x64" href="../../assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<div class="ew" style="background: var(--Bg); color: var(--Text2); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; line-height: 1.55; min-height: 100vh">
+
+<header style="background: #16151a">
+<nav class="ew-nav" aria-label="Hauptmenü" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="../index.html" aria-label="EsteemWorks Startseite" style="display: flex; align-items: center"><img src="../../assets/img/esteemworks-wordmark-ember-dark.svg" alt="EsteemWorks" width="187" height="30" style="height: 30px; width: auto; display: block"></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 600">
+<a href="../index.html#tv">Alle Apps</a>
+<a href="#install">Installieren</a>
+<a href="#checks">Prüfungen</a>
+<a href="https://github.com/esteemworks/app-manager">Quellcode</a>
+<div role="group" aria-label="Sprache" style="display: inline-flex; border: 1px solid rgba(255,255,255,.24); border-radius: 6px; overflow: hidden; font-size: 13px">
+<a href="../../android-tv/index.html" hreflang="en" lang="en" style="padding: 4px 10px">EN</a>
+<a href="index.html" hreflang="de" lang="de" aria-current="true" style="padding: 4px 10px; background: rgba(255,255,255,.12); color: #ffffff">DE</a>
+</div>
+</div>
+</nav>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 56px">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; align-items: center; gap: 18px">
+<img src="../../assets/img/android-tv-icon.png" alt="" width="72" height="72" style="width: 72px; height: 72px">
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: clamp(38px, 4.4vw, 52px); line-height: 1; color: #ffffff">EsteemWorks für Android TV</h1>
+</div>
+<p style="margin: 0; font-size: 18px; color: #cfcfcf; max-width: 32em">Installiert die EsteemWorks-Apps auf deinem Fernseher, etwa Andito und Laterna, und hält sie aktuell. Jeder Download wird geprüft, bevor Android ihn sieht.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="ew-btn ew-btn-primary" href="https://github.com/esteemworks/app-manager/releases/latest">APK herunterladen</a>
+<a class="ew-btn ew-btn-hero" href="#install">So installierst du sie</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #cfcfcf">Für Android 9 und neuer. Kostenlos und quelloffen unter der MIT-Lizenz.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0">
+<div style="padding: 10px 10px 14px; background: #0b0a0d; border-radius: 14px; border: 1px solid rgba(255,255,255,.14)"><img src="../../assets/img/android-tv-banner.png" alt="Vier Kacheln in Glut auf einem dunklen Raster, das Zeichen von EsteemWorks für Android TV" width="1600" height="900" style="display: block; width: 100%; height: auto; border-radius: 6px"></div>
+</div>
+</section>
+</header>
+<div aria-hidden="true" style="height: 3px; background: linear-gradient(90deg, #f59f00, #e8590c, #c92a2a)"></div>
+
+<main>
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 80px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 40px; line-height: 1.1; color: var(--Text1)">Was sie kann</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px">
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Auf diesem Fernseher und verfügbar</h3>
+<p style="margin: 0; color: var(--Text3)">Was von der Familie installiert ist und was dazukommen kann. Angeboten wird nur, was zu deinem Gerät passt.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Eine Seite je App</h3>
+<p style="margin: 0; color: var(--Text3)">Installieren, aktualisieren, öffnen und deinstallieren. Was neu ist und wo der Quellcode liegt.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Updates von selbst</h3>
+<p style="margin: 0; color: var(--Text3)">Einmal am Tag mit Netz, für die Apps, die sie selbst installiert hat. Ab Android 12 ohne Rückfrage. Sich selbst zuletzt.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Aus anderer Quelle</h3>
+<p style="margin: 0; color: var(--Text3)">Eine Fassung mit einem anderen Schlüssel kann keine Updates bekommen. Die App sagt das und bietet an, sie von EsteemWorks neu zu installieren.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Alte und neue Namen</h3>
+<p style="margin: 0; color: var(--Text3)">Sie weiß, dass Andito Launcher TV Home ablöst, installiert die neue Fassung daneben und bietet danach an, die alte zu entfernen.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Schlicht und ruhig</h3>
+<p style="margin: 0; color: var(--Text3)">Eine Aufgabe, gut gemacht: keine Uhr, keine bewegten Bilder, keine Einstellungen fürs Aussehen. Auf Englisch und Deutsch.</p>
+</div>
+</div>
+</section>
+
+<section id="install" style="background: var(--Surface2); border-top: 1px solid var(--Line); border-bottom: 1px solid var(--Line)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 46em">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.12; color: var(--Text1)">Einmal installieren</h2>
+<p style="margin: 0; color: var(--Text3)">Die APK von GitHub herunterladen. Android fragt einmal, ob es Apps aus dieser Quelle installieren darf.</p>
+</div>
+<a class="ew-btn ew-btn-primary" href="https://github.com/esteemworks/app-manager/releases/latest">APK herunterladen</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px">
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Von einem USB-Stick</h3>
+<p style="margin: 0; color: var(--Text3)">Die APK auf den Stick kopieren und mit dem Dateimanager des Fernsehers öffnen.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Vom Handy</h3>
+<p style="margin: 0; color: var(--Text3)">Die APK mit einer App zum Teilen von Dateien schicken, die auf beiden läuft.</p>
+</div>
+<div style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; color: var(--Text1)">Mit adb</h3>
+<p style="margin: 0; color: var(--Text3)"><code>adb install</code> mit der heruntergeladenen APK ausführen.</p>
+</div>
+</div>
+<p style="margin: 0; color: var(--Text3)">Andito und Laterna können sie auch installieren: Über, "EsteemWorks holen".</p>
+</div>
+</section>
+
+<section id="checks" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 40px; display: flex; flex-wrap: wrap; gap: 32px 56px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15; color: var(--Text1)">Geprüft, bevor Android es sieht</h2>
+<p style="margin: 0; color: var(--Text3)">Der Katalog liegt auf dieser Seite, die APKs kommen aus den Releases der Apps auf GitHub. Nichts über dich wird irgendwohin geschickt. Mit KI gemacht.</p>
+</div>
+<ul style="flex: 1 1 520px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; color: var(--Text3)">
+<li><strong style="color: var(--Text1)">SHA-256</strong> jedes Downloads gegen den Katalog</li>
+<li><strong style="color: var(--Text1)">Paketname</strong> gegen die App, die es sein soll</li>
+<li><strong style="color: var(--Text1)">Signaturzertifikat</strong> gegen den eigenen Schlüssel der App, damit ein Update nur vom selben Herausgeber kommen kann</li>
+</ul>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 24px">
+<a href="../andito/index.html" style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--Text3)">
+<img src="../../assets/img/andito-icon.png" alt="" width="48" height="48" style="width: 48px; height: 48px; flex-shrink: 0">
+<span style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Mehr von EsteemWorks</span>
+<span style="font-size: 18px; font-weight: 700; color: var(--Text1)">Andito Launcher</span>
+<span>Ein ruhiger Startbildschirm, der der Tageszeit folgt.</span>
+</span>
+</a>
+<a href="../laterna/index.html" style="background: var(--Surface); border: 1px solid var(--Line); border-radius: 10px; padding: 24px; display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--Text3)">
+<img src="../../assets/img/laterna-icon.png" alt="" width="48" height="48" style="width: 48px; height: 48px; flex-shrink: 0">
+<span style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Mehr von EsteemWorks</span>
+<span style="font-size: 18px; font-weight: 700; color: var(--Text1)">Laterna</span>
+<span>SmartTube in neuem Gewand, mit allem, was es kann.</span>
+</span>
+</a>
+</section>
+</main>
+
+
+<footer class="ew-foot" style="background: var(--Footer); border-top: 1px solid var(--Line)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 40px; display: flex; flex-wrap: wrap; gap: 32px 64px; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 280px">
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/img/esteemworks-wordmark-ember-dark.svg"><img src="../../assets/img/esteemworks-wordmark-ember-light.svg" alt="EsteemWorks" width="149" height="24" style="height: 24px; width: auto; display: block; align-self: flex-start"></picture>
+<p style="margin: 0; font-size: 14px; color: var(--Text4)">Kostenlose Apps für Windows 11 und Android TV.</p>
+<p style="margin: 0; font-size: 14px; color: var(--Text4)">Ihr Quellcode ist offen unter der MIT-Lizenz; die gemeinsame Bibliothek in den Windows-Apps ist mit ihnen frei nutzbar, aber nicht Open Source. Laterna ist ein Fork von SmartTube von yuliskov, ebenfalls unter der MIT-Lizenz, und gehört weder zu SmartTube noch zu Google oder YouTube.</p>
+<p style="margin: 0; font-size: 14px; color: var(--Text4)">Kein Konto und keine Telemetrie: Die Apps verbinden sich mit GitHub, für Updates und die Galerie von DynaTones. Laterna verbindet sich außerdem mit YouTube und den Diensten, die SmartTube nutzt. Diese Seite setzt keine Cookies.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Windows</p>
+<a href="../startqueue/index.html">StartQueue</a>
+<a href="../dynatones/index.html">DynaTones</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Fernseher</p>
+<a href="../andito/index.html">Andito Launcher</a>
+<a href="../laterna/index.html">Laterna</a>
+<a href="../android-tv/index.html">EsteemWorks für Android TV</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Projekt</p>
+<a href="https://github.com/esteemworks">GitHub</a>
+<a href="../index.html#organizations">Für Organisationen</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--Text4)">Rechtliches</p>
+<a href="../datenschutz/index.html">Datenschutz</a>
+<a href="../impressum/index.html">Impressum</a>
+<a href="https://github.com/esteemworks/StartQueue/blob/main/LICENSE">MIT-Lizenz</a>
+</div>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px 32px; font-size: 13px; color: var(--Text4)">© 2026 Leon Tüpker. Ein Hobbyprojekt, mit KI gemacht.</div>
+</footer>
+
+</div>
+</body>
+</html>

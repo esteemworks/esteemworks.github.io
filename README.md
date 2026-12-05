@@ -1,6 +1,7 @@
 # esteemworks.github.io
 
-The website of EsteemWorks, a small family of free Windows apps: StartQueue and DynaTones.
+The website of EsteemWorks, a small family of free apps: StartQueue and DynaTones for Windows, Andito Launcher, Laterna
+and EsteemWorks for Android TV (the app manager) for the TV.
 
 Plain static HTML in English and German, one stylesheet, no JavaScript. It makes no requests to other hosts: the font
 (Bricolage Grotesque, SIL Open Font License, in `assets/fonts`) and all images are part of the site. Light and dark
@@ -11,6 +12,9 @@ follow the color mode of the device.
 | `index.html`, `de/index.html` | Home |
 | `startqueue/`, `de/startqueue/` | StartQueue |
 | `dynatones/`, `de/dynatones/` | DynaTones |
+| `andito/`, `de/andito/` | Andito Launcher |
+| `laterna/`, `de/laterna/` | Laterna |
+| `android-tv/`, `de/android-tv/` | EsteemWorks for Android TV, the app manager |
 | `imprint/`, `de/impressum/` | Imprint (draft) |
 | `privacy/`, `de/datenschutz/` | Privacy (draft) |
 | `catalog/` | The family catalog for the app managers: `android.json`, `windows.json`, `index.json`. Written by the workflow `Catalog`, not by hand |
@@ -25,6 +29,11 @@ Open `index.html` in a browser. All links are relative, so the site works straig
 - The screenshots in `assets/img` (`startqueue-light.png`, `startqueue-dark.png`, `dynatones-light.png`,
   `dynatones-dark.png`) come from the apps' `docs/images`; replace them under the same names when they are taken again
 - Versions and setup sizes on the app pages are written in the HTML; update them with each release
+- The TV pages name no version: their buttons lead to each app's latest release. Their pictures come from the apps'
+  own banner art, and the TV screens carry no third-party content: Andito's favorites show family and neutral tiles,
+  Laterna's video pictures are blurred. Keep it that way when they are taken again
+- The privacy pages (`privacy/`, `de/datenschutz/`), section "The apps", still describe StartQueue and DynaTones only;
+  the TV apps need their part there, Laterna with the services it inherits from SmartTube
 
 ## Publishing
 
