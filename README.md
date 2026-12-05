@@ -13,6 +13,7 @@ follow the color mode of the device.
 | `dynatones/`, `de/dynatones/` | DynaTones |
 | `imprint/`, `de/impressum/` | Imprint (draft) |
 | `privacy/`, `de/datenschutz/` | Privacy (draft) |
+| `catalog/` | The family catalog for the app managers: `android.json`, `windows.json`, `index.json`. Written by the workflow `Catalog`, not by hand |
 
 ## Preview
 
@@ -29,3 +30,11 @@ Open `index.html` in a browser. All links are relative, so the site works straig
 
 The site goes live through GitHub Pages at https://esteemworks.github.io/ only once this repository is made public and
 Pages is switched on for the `main` branch. `.nojekyll` makes Pages serve the files as they are.
+
+## The family catalog
+
+`.github/workflows/catalog.yml` runs every hour (and by hand under Actions). It reads the public repositories of
+`esteemworks`, takes each newest release that carries `esteemworks-app.json`, checks it with `tools/build_catalog.py`
+and commits `catalog/` when an app changed. The rules are in EsteemWorks.Kit, `STANDARD.md`, section 11; the
+builder's source, its format and a test without the network are in `esteemworks/app-manager`, folder `catalog/`.
+The catalog holds only what the releases publish anyway; it adds no requests to the site's pages.
