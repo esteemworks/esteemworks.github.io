@@ -32,8 +32,8 @@ Open `index.html` in a browser. All links are relative, so the site works straig
 - The TV pages name no version: their buttons lead to each app's latest release. Their pictures come from the apps'
   own banner art, and the TV screens carry no third-party content: Andito's favorites show family and neutral tiles,
   Laterna's video pictures are blurred. Keep it that way when they are taken again
-- The privacy pages (`privacy/`, `de/datenschutz/`), section "The apps", still describe StartQueue and DynaTones only;
-  the TV apps need their part there, Laterna with the services it inherits from SmartTube
+- The privacy pages (`privacy/`, `de/datenschutz/`) have a section "The TV apps" since 5 December 2026; it belongs
+  in the legal check with the rest of the page
 
 ## Publishing
 
