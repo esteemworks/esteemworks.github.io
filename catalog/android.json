@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-05T13:05:01Z",
+  "generated": "2026-12-05T14:09:04Z",
   "apps": [
     {
       "id": "andito",
@@ -89,6 +89,56 @@
           ],
           "notes": {
             "en": "- First version: the family's apps on this device and those that could be, from the catalog on GitHub\n- Install, update, open and uninstall; each app's page shows what is new and where its source code is\n- Checks every download against its SHA-256 and the app's signing key before Android installs it\n- Updates apps it installed itself once a day without a question (Android 12 and later), switchable under Settings\n- Recognises a copy from another source and offers to reinstall it from EsteemWorks\n- Moves an app from its old id to the family's id (such as TV Home to Andito Launcher)\n- Pre-releases on request, the kind of device by hand, English and German"
+          }
+        }
+      }
+    },
+    {
+      "id": "laterna",
+      "name": {
+        "en": "Laterna",
+        "de": "Laterna"
+      },
+      "summary": {
+        "en": "YouTube for the TV in the family's look",
+        "de": "YouTube für den Fernseher im Look der Familie"
+      },
+      "repository": "esteemworks/Laterna",
+      "releases": {
+        "stable": {
+          "version": "32.87.1",
+          "released": "2026-12-05",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.1",
+          "builds": [
+            {
+              "tags": [
+                "android-tv",
+                "google-tv"
+              ],
+              "package": "io.github.esteemworks.laterna",
+              "versionCode": 247701,
+              "minSdk": 28,
+              "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
+              "replaces": [],
+              "files": [
+                {
+                  "abi": "armeabi-v7a",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.1/Laterna-32.87.1-armeabi-v7a.apk",
+                  "sha256": "8b111993f7f46562886ff947177472ae79cdcfd3c31ef1f0ed346bfcb65dfcb9",
+                  "size": 65862228
+                },
+                {
+                  "abi": "arm64-v8a",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.1/Laterna-32.87.1-arm64-v8a.apk",
+                  "sha256": "12e9b9a1323aefd8ef9e6ccb1596afc1ca03fffd32ab91023b7c2cd61c46e92f",
+                  "size": 76479248
+                }
+              ],
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.1/Laterna-banner.png"
+            }
+          ],
+          "notes": {
+            "en": "The first version of Laterna.\n\n- The look of Andito on every screen: a night scene, frosted glass, soft shadows, one focus, Bricolage Grotesque\n- A rail on the left that grows into the menu; sections switch on OK\n- A calmer first menu on a fresh install: Home, Subscriptions, History, Playlists, Channels and Music; the other sections can be switched on under Settings, Sections\n- The menu opens and closes more smoothly, and the scene holds still while the remote is in use\n- Search as a page in the glass: the field on top, suggestions and results below it\n- Player: a floating dock of glass over the picture, the bar over the full width, eleven buttons and the rest under More, an info line of channel, views and date\n- Suggestions under the player work again, and SponsorBlock segments carry the SponsorBlock logo and their own colors\n- Settings: a section \"Laterna\" with accent, background and motion; a new accent shows at once, without a restart\n- Backgrounds drawn in code: a lantern terrace by default, and a magic lantern show\n- A clearer focus on cards: a white ring and the accent as a glow under the card\n- The signed-out Home opens with the focus on Sign in\n- Sign-in and \"Add device\" with the scene behind two glass sheets and the QR code on a white card\n- About page naming SmartTube as the base; made with AI\n- Own icon, banner and start window\n- Light accents keep white symbols at 3:1 contrast\n- Android 9 or later"
           }
         }
       }
