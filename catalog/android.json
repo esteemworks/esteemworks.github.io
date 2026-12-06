@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T19:16:53Z",
+  "generated": "2026-12-06T22:59:41Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.21.0",
+          "version": "0.22.0",
           "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.21.0",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.22.0",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 49,
+              "versionCode": 50,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.21.0/Andito-0.21.0.apk",
-                  "sha256": "fa235fba4defe88d1e15d41408f6fbefad3aa47730fa6a72659ba630d89c9cdf",
-                  "size": 3630459
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.22.0/Andito-0.22.0.apk",
+                  "sha256": "88bd0ac5f43769c6b2fe4c837b330c8261abfa1763a33d3ef26c38204c08cbcc",
+                  "size": 3727351
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.21.0/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.22.0/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- Now playing: what plays on the TV, from any app that reports a media session (Spotify, YouTube Music, Plex, Jellyfin and others), shows in a piece of glass right of the bar at the top, with cover, title, artist, app and a thin line for how far the piece has come. Right from the bar or up from the favorites reaches it. With the focus in it, Previous, Play or Pause and Next come out inside the glass; OK on the piece itself opens the app. When nothing plays, it is not there. The favorite of the app that plays carries a small mark that moves with the music and stands still while it is paused. A paused piece goes after ten minutes\n- Now playing needs notification access, once: Settings or About, Setup, open the TV's page for it. It can be switched off in Settings. Andito reads no notification and listens only while the home screen shows\n- About puts every control first and the facts after them, as plain lines on the glass: nothing looks as if the remote could reach it when it cannot. The version is now the subtitle of the update row\n- A settings page opened anew starts at the top. Background used to open on the chosen picture, below its colors; a page that is only a choice still opens on the entry that is chosen\n- With the focus on the last row of a settings page, the page shows its end, and Down scrolls on to what stands below\n- The back button of the settings is a rounded square, no longer a disc, as the family's other controls\n- The rows under the favorites end at the rounded shape of their glass while they scroll: nothing slips out past its upper corners any more, and they sink into the glass at the corners as along its edges\n- The rows under the favorites show where you are, with the same thin track as the settings and all apps"
+            "en": "- All sixteen pictures have depth, as chosen on the canvas (\"paper with depth\"): the same paper scenes, now with near, middle and far. Far planes take on the air of the hour and grow lighter and simpler, the farthest are a little soft, near ones stay sharp. The sun, the moon and their rings are as soft as what stands in front of them, so nothing sharp sits behind something blurred\n- The scenes show depth themselves: things grow smaller with distance, there are more planes, framing pieces stand in the bottom corners and what stands on the ground casts a shadow. Woods has five rows of trees down to a far hill line, a near bank with stones, a path and ferns; Lisboa steps down in terraces to the river, with the near houses at the sides; Skyline has a river in front; Coast has small hotels and palms down the shore and a lifeguard hut; Cumulus a third balloon, Tide a far sail and a buoy, Orbit a near moon, Koi fish deep down in the pond\n- The light follows the time of day in every picture: low on the left in the morning, high by day, low on the right in the evening, the moon at night. Coast's sun used to stand in one place\n- The clock stays easy to read in the light hours on every picture\n- A picture that is shown for the first time no longer holds up the home screen: the screen stands at once on the picture's base color, and the picture fades in as soon as it is drawn"
           }
         }
       }
