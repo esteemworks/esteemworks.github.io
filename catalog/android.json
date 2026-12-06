@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T02:55:13Z",
+  "generated": "2026-12-06T02:59:09Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.4",
+          "version": "32.87.5",
           "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.4",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.5",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247704,
+              "versionCode": 247705,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.4/Laterna-32.87.4-armeabi-v7a.apk",
-                  "sha256": "17f95b03d52d49c3bfe97490ca433286450980d743496d010a219ee302fc6cd2",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.5/Laterna-32.87.5-armeabi-v7a.apk",
+                  "sha256": "2fb115bac1adc540164ff36a2680720635c66176e4ab170b94be0b9ada1322d9",
                   "size": 63675306
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.4/Laterna-32.87.4-arm64-v8a.apk",
-                  "sha256": "174ba143e6d402470fa72e1935e9b6d58dfc256b8fe8c084fcecbb1c8adbfa0d",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.5/Laterna-32.87.5-arm64-v8a.apk",
+                  "sha256": "092701eebc200669b1c3a6ce9acb3159442a1a98e1a2a12f8fcdc54f3c403aa8",
                   "size": 74292326
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.4/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.5/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Signed out, the account row at the top of the menu lights up again when the focus comes to it; it stayed dark after a while (the light lost its link to the row)\n- The first start after an install or an update shows the right background at once: the scene as it was last built, or the plain night of the start window, never the older picture of the town\n- Sign in: the code to scan sits on a square card, centred on the code and the words beside it, and no longer higher than them\n- Backup: the folder on Google Drive and in Documents is called LaternaBackup, and Laterna's own settings (colors, background, glass, motion, the player's bar) are backed up and restored with the rest\n- Checks before every release keep the account row's light, the start background, the code's place and the backup's contents from going back"
+            "en": "- Signed out, the first start stays on Home, which shows the sign-in hint, instead of jumping to Music; Music is one step down the menu"
           }
         }
       }
