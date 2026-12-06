@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T18:16:40Z",
+  "generated": "2026-12-06T19:16:53Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.9",
+          "version": "32.87.10",
           "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.9",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.10",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247709,
+              "versionCode": 247710,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.9/Laterna-32.87.9-armeabi-v7a.apk",
-                  "sha256": "2a0a551702e6cedfdea87c5b52d144894f0212436a9f0b00aec61d1d5342e006",
-                  "size": 63806682
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.10/Laterna-32.87.10-armeabi-v7a.apk",
+                  "sha256": "e2ab3b45e89048658b4d430cd6be277115a56a06ec7adc8fbb2b94a66673a844",
+                  "size": 63811206
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.9/Laterna-32.87.9-arm64-v8a.apk",
-                  "sha256": "defd1b616539a2fef067faa9d192870448d3e807f48c3ca6f23474d22fd16541",
-                  "size": 74423702
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.10/Laterna-32.87.10-arm64-v8a.apk",
+                  "sha256": "137566c129829ba28c919cf6c82577270a0f8de307dd6b2a30d348a6aaa856d9",
+                  "size": 74428226
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.9/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.10/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Menus: every action in the menu of a video, a channel or the rail has its symbol before its name\n- Menu of a video: the head shows what it is about, the video's picture, its title, the channel with its picture, views and age\n- Cards: the channel's picture stands before its name once Laterna has met the channel, in the player or on a channel card. The channel and the facts below the title are on two lines again on Home, where YouTube had changed how it separates them"
+            "en": "- Player: the veil lies lightly over the whole picture and is a step darker under the title and the buttons, so the words read on a bright video\n- Player: with the notch on, the clock beside the title no longer flashes up each time the controls come up\n- Notch: the date can stand beside the time, left or right\n- Comments: no grey box beside the picture when moving between comments, only the focus plate. The fades lie on the list's own edges, no comment shows on past them, and the comment with the focus stands clear of them"
           }
         }
       }
