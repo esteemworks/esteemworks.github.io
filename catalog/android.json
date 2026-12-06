@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T13:24:15Z",
+  "generated": "2026-12-06T17:10:43Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.7",
+          "version": "32.87.8",
           "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.7",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.8",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247707,
+              "versionCode": 247708,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.7/Laterna-32.87.7-armeabi-v7a.apk",
-                  "sha256": "60d28b16943980b814bfaa78954df6c7d0b4c93c7edb9a84561542084cfeb5fa",
-                  "size": 63710982
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.8/Laterna-32.87.8-armeabi-v7a.apk",
+                  "sha256": "2d69bbbd7f2a506e3985e8141903145216fbf13390579dc888f3b8edefe95505",
+                  "size": 63775142
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.7/Laterna-32.87.7-arm64-v8a.apk",
-                  "sha256": "25910f4be862a57c7ec61ed26ce170707ec05a8a311726467b793b339c45c807",
-                  "size": 74328002
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.8/Laterna-32.87.8-arm64-v8a.apk",
+                  "sha256": "4e47f5d0b2496765b1c2a851fab70e09e35536b15b3889326eba7967740bf2c4",
+                  "size": 74392162
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.7/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.8/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Player: the clock now hangs from the top edge in the middle as a small black notch, instead of the corner where subtitles and logos live. Beside the time it can show the channel's picture, a progress ring, the time left, when the video ends, its likes or the chapter's number; a thin line shows how far the video is, and a chapter that begins is named for a few seconds. All of it is set under Settings, Laterna, Notch\n- Player: the buttons name themselves when they get the focus, the button grows to hold its name and the others move aside. The tooltips are gone: they stayed on the picture as lone labels when the controls hid, and stood over each other\n- Comments and live chat in Laterna's sheet: one row per comment with the picture, the author and the age, the words, and likes and replies as symbols; no bubbles. The player button is called Comments\n- Chapters as a row of cards under the controls, each with its title and start time\n- More: the further actions with their own symbols, and Unsubscribe named as such while subscribed"
+            "en": "- The bell has a real sheet: an update for Laterna comes first, then the notifications, the new ones apart from the earlier ones, each with its thumbnail, channel and time. OK plays, holding OK offers Play, Add to queue and Hide. Signed out, with nothing new, or when YouTube does not answer, the sheet says so and offers the one thing to do. The bell is lit while its sheet is open and has a point when something new waits\n- Player: the buttons name themselves in a tooltip under their group instead of growing; Next shows the next video with its picture and title. Long names no longer stretch the bar\n- Player: the playback mode is a page of choices with every mode, the one that is on checked, instead of a button that cycles through modes you cannot see\n- Player: More ends with the settings that act on the player: the notch, the buttons in the bar and all player settings\n- Player: while the bar has the focus for seeking, the buttons below step back, smaller and fainter, and grow back when the focus goes down to them\n- Player: the veil behind the controls is lighter and goes on evenly under the suggestions, without an edge when you scroll down\n- Player: Up with the controls hidden opens them again. Skipping to the next chapter with Up stays a choice in the player settings\n- Notch: with the progress line on, the notch is a little taller, so the line no longer sits tight under the pictures\n- Backgrounds: Lanterns and Magic lantern also come in depth, layers from far to near with the far ones soft and mist between them, each also as an OLED cut. Choose them under Settings, Laterna, Background"
           }
         }
       }
