@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T11:13:40Z",
+  "generated": "2026-12-06T13:24:15Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.6",
+          "version": "32.87.7",
           "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.6",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.7",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247706,
+              "versionCode": 247707,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.6/Laterna-32.87.6-armeabi-v7a.apk",
-                  "sha256": "566fa6f0bd7e3f8b4831244231296560fdae1f2ae161be20562ed757c3dd8d0b",
-                  "size": 63675306
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.7/Laterna-32.87.7-armeabi-v7a.apk",
+                  "sha256": "60d28b16943980b814bfaa78954df6c7d0b4c93c7edb9a84561542084cfeb5fa",
+                  "size": 63710982
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.6/Laterna-32.87.6-arm64-v8a.apk",
-                  "sha256": "331c8ebf94ffb41c076eeef215ede47137c50b8ea8a7f696824f03ee12203fd8",
-                  "size": 74292326
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.7/Laterna-32.87.7-arm64-v8a.apk",
+                  "sha256": "25910f4be862a57c7ec61ed26ce170707ec05a8a311726467b793b339c45c807",
+                  "size": 74328002
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.6/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.7/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Player: no more crashes on TVs with a Realtek chip (the TCL among them) while moving through the player. The glass of the buttons took its color from frames copied out of the playing video, and the driver of those TVs crashed in that copy; it now takes its color from the video's thumbnail, once per video"
+            "en": "- Player: the clock now hangs from the top edge in the middle as a small black notch, instead of the corner where subtitles and logos live. Beside the time it can show the channel's picture, a progress ring, the time left, when the video ends, its likes or the chapter's number; a thin line shows how far the video is, and a chapter that begins is named for a few seconds. All of it is set under Settings, Laterna, Notch\n- Player: the buttons name themselves when they get the focus, the button grows to hold its name and the others move aside. The tooltips are gone: they stayed on the picture as lone labels when the controls hid, and stood over each other\n- Comments and live chat in Laterna's sheet: one row per comment with the picture, the author and the age, the words, and likes and replies as symbols; no bubbles. The player button is called Comments\n- Chapters as a row of cards under the controls, each with its title and start time\n- More: the further actions with their own symbols, and Unsubscribe named as such while subscribed"
           }
         }
       }
