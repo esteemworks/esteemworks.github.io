@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T01:46:15Z",
+  "generated": "2026-12-06T01:53:50Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.2",
-          "released": "2026-12-05",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.2",
+          "version": "32.87.3",
+          "released": "2026-12-06",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.3",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247702,
+              "versionCode": 247703,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.2/Laterna-32.87.2-armeabi-v7a.apk",
-                  "sha256": "4a7c64c7f2b98a835f19102d94595e485a4da0e26040e73e3dbaf440b99e0f08",
-                  "size": 65866368
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.3/Laterna-32.87.3-armeabi-v7a.apk",
+                  "sha256": "902ba9c094fabaabf603f9f55b56621d5b8cbdb6cc746e23ed09e50a3008cc15",
+                  "size": 65954530
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.2/Laterna-32.87.2-arm64-v8a.apk",
-                  "sha256": "be6b8a50ce979623f2f2f5fda027c0f70799fd34104efbc2c50049866492f7c5",
-                  "size": 76483388
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.3/Laterna-32.87.3-arm64-v8a.apk",
+                  "sha256": "da3ac1ad2dbb8f6c6e347588043c179728bfc9f0b4de01b0acfef744746dfbdb",
+                  "size": 76571550
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.2/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.3/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Signed in, the menu shows the account's name beside its picture, not \"Sign in\"\n- The account row lights up only while it has the focus\n- OK on the account opens the account dialog: another account, add an account, or none; it no longer switches straight to the next account"
+            "en": "- Player: the chapter that plays stands in the line of facts, beside the channel, and no longer as a line of its own\n- Player: choose which buttons sit in the bar and which go under More, under Settings, Laterna, Player\n- Player: the glass of the buttons takes a little of the picture's color, slowly and without a live blur; it holds still while you move through the buttons\n- Player: a full layout pass ran in every frame for as long as the player was open; it no longer does, which saves the Chromecast about half of Laterna's processor time while a video plays\n- Player: the date is a plain readout at the right, no longer a plate that looked like a button\n- Tooltips as labels: a dark plate with a small pointer, above the group of buttons, after half a second of rest\n- Corners: no more pills; a corner is at most a third of the shorter side, on the player's groups, the microphone, the search field and the empty state's button\n- A found update waits at the bell in the top bar, marked with a point, and no longer as a section at the top of the menu; the bell offers it first\n- The round launcher icon of Google TV has no white corners any more (adaptive icon)\n- German for Laterna's own settings"
           }
         }
       }
