@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T17:10:43Z",
+  "generated": "2026-12-06T18:16:40Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.8",
+          "version": "32.87.9",
           "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.8",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.9",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247708,
+              "versionCode": 247709,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.8/Laterna-32.87.8-armeabi-v7a.apk",
-                  "sha256": "2d69bbbd7f2a506e3985e8141903145216fbf13390579dc888f3b8edefe95505",
-                  "size": 63775142
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.9/Laterna-32.87.9-armeabi-v7a.apk",
+                  "sha256": "2a0a551702e6cedfdea87c5b52d144894f0212436a9f0b00aec61d1d5342e006",
+                  "size": 63806682
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.8/Laterna-32.87.8-arm64-v8a.apk",
-                  "sha256": "4e47f5d0b2496765b1c2a851fab70e09e35536b15b3889326eba7967740bf2c4",
-                  "size": 74392162
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.9/Laterna-32.87.9-arm64-v8a.apk",
+                  "sha256": "defd1b616539a2fef067faa9d192870448d3e807f48c3ca6f23474d22fd16541",
+                  "size": 74423702
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.8/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.9/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- The bell has a real sheet: an update for Laterna comes first, then the notifications, the new ones apart from the earlier ones, each with its thumbnail, channel and time. OK plays, holding OK offers Play, Add to queue and Hide. Signed out, with nothing new, or when YouTube does not answer, the sheet says so and offers the one thing to do. The bell is lit while its sheet is open and has a point when something new waits\n- Player: the buttons name themselves in a tooltip under their group instead of growing; Next shows the next video with its picture and title. Long names no longer stretch the bar\n- Player: the playback mode is a page of choices with every mode, the one that is on checked, instead of a button that cycles through modes you cannot see\n- Player: More ends with the settings that act on the player: the notch, the buttons in the bar and all player settings\n- Player: while the bar has the focus for seeking, the buttons below step back, smaller and fainter, and grow back when the focus goes down to them\n- Player: the veil behind the controls is lighter and goes on evenly under the suggestions, without an edge when you scroll down\n- Player: Up with the controls hidden opens them again. Skipping to the next chapter with Up stays a choice in the player settings\n- Notch: with the progress line on, the notch is a little taller, so the line no longer sits tight under the pictures\n- Backgrounds: Lanterns and Magic lantern also come in depth, layers from far to near with the far ones soft and mist between them, each also as an OLED cut. Choose them under Settings, Laterna, Background"
+            "en": "- Menus: every action in the menu of a video, a channel or the rail has its symbol before its name\n- Menu of a video: the head shows what it is about, the video's picture, its title, the channel with its picture, views and age\n- Cards: the channel's picture stands before its name once Laterna has met the channel, in the player or on a channel card. The channel and the facts below the title are on two lines again on Home, where YouTube had changed how it separates them"
           }
         }
       }
