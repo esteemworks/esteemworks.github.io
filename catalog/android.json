@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T00:20:59Z",
+  "generated": "2026-12-06T00:41:01Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.20.2",
-          "released": "2026-12-05",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.20.2",
+          "version": "0.20.3",
+          "released": "2026-12-06",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.20.3",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 47,
+              "versionCode": 48,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.20.2/Andito-0.20.2.apk",
-                  "sha256": "63e07bf4f1724c028a8e6d6d31789a64afee2550715367addcb0b920b417e699",
-                  "size": 3426639
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.20.3/Andito-0.20.3.apk",
+                  "sha256": "ab3b7832591eca65575412f07a76b1730cd2f08ed39e27c3fbc3c09fbb9e7d11",
+                  "size": 3593551
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.20.2/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.20.3/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- Lisboa: the grey tomcat is a light grey again, set off from the houses behind him. In 0.20.1 he came out lilac, in the tone of the walls"
+            "en": "- The icon fills its circle on Google TV: no white shows at its corners any more. Andito has an adaptive icon now, the paper arches in the middle and the night sky to every edge, and one in a single colour for themed icons\n- Apps installed, removed or updated while Andito is open show up at once, in the favorites and in the list of all apps. The focus stays on the app it was on, or moves to the next one if that app went"
           }
         }
       }
