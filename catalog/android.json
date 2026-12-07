@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-07T02:01:22Z",
+  "generated": "2026-12-07T09:12:04Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.12",
+          "version": "32.87.13",
           "released": "2026-12-07",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.12",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.13",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247712,
+              "versionCode": 247713,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.12/Laterna-32.87.12-armeabi-v7a.apk",
-                  "sha256": "829a386e2deb48801341cfa4fbb5170f93c432568b2aa4b835847052bf228bea",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.13/Laterna-32.87.13-armeabi-v7a.apk",
+                  "sha256": "2393897110c83dc6b12e51a02e52245c1a7062c9a750f34c387f25928e1ba888",
                   "size": 63825630
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.12/Laterna-32.87.12-arm64-v8a.apk",
-                  "sha256": "fb83fab082f21b0cb57c44f56a944c53ac631657ff73000a4ea1ced69e35054f",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.13/Laterna-32.87.13-arm64-v8a.apk",
+                  "sha256": "5762571581335ba2a81c33dd22efeef98cf45da2a8e0538e4a277c97caa82acb",
                   "size": 74442650
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.12/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.13/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Player: Down from the controls brings up a pane of glass behind the suggestions and the other rows, as on Home; it goes again on Up. The rows start where Home's do, long rows run to the edge, short ones spread over the width, the rows fade at the pane's edges and a thin track shows where one is. The controls stay as they are\n- Account: Up from Home in the rail reaches the account again after a search. The search page had taken its place, so Up went to the search\n- Search: the suggestion with the focus shows it, with the light plate and its ring\n- Search: the field with the focus is lit evenly and calmly, without the glare over its upper half\n- Settings, menus, notices and choice pages fade into the glass at the top and the bottom while more lies past them, and a thin track shows where one is. The settings used to be cut hard at the bottom\n- Player: on a TV that draws its interface smaller and scales it up to 4K, no line of video shines through above the notch any more\n- Accent: the choice that follows the home screen is called Like Andito\n- Updates: without the EsteemWorks app manager, Laterna updates itself in the background every six hours on Android 12 and later, never while it is shown or plays (with the screen off it may). Settings, Laterna, Update automatically turns it off. Where Android wants to ask, the update keeps waiting at the bell"
+            "en": "- Player: the pane behind the rows reads as milky glass, a step lighter than the veil, with light from above and its edge line. Over a video it had looked like the veil itself"
           }
         }
       }
