@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-07T01:59:32Z",
+  "generated": "2026-12-07T02:01:22Z",
   "apps": [
     {
       "id": "andito",
@@ -62,9 +62,9 @@
       "repository": "esteemworks/app-manager",
       "releases": {
         "stable": {
-          "version": "0.1.6",
-          "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.6",
+          "version": "0.1.7",
+          "released": "2026-12-07",
+          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.7",
           "builds": [
             {
               "tags": [
@@ -72,23 +72,23 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.apps",
-              "versionCode": 7,
+              "versionCode": 8,
               "minSdk": 28,
               "certificateSha256": "e935c07eec4d13b6882dc5a45ece89a79dbd16cdb233fc4d832ee8f079312690",
               "replaces": [],
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.6/EsteemWorks-0.1.6.apk",
-                  "sha256": "844f43c4e6a7570422919af205805f4a9eded3ddc89d76e9a51e63b47300997d",
-                  "size": 2410899
+                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.7/EsteemWorks-0.1.7.apk",
+                  "sha256": "111aaa15bd238bddb268695fb4fadc758cf9c46627e839deb514867331ddde36",
+                  "size": 2419207
                 }
               ],
-              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.6/EsteemWorks-banner.png"
+              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.7/EsteemWorks-banner.png"
             }
           ],
           "notes": {
-            "en": "- Coming back to the manager after a quarter of an hour or more, it asks for new versions at once, so a release out since then shows without pressing \"Check for updates\""
+            "en": "- Updates install on their own: the manager checks every 6 hours, also after a restart of the TV, and installs while the TV rests, never into the app in use. While the manager is open, the other apps' updates go at once\n- An app Android will update only with a question says so on its tile and its page; after that one confirmed update the manager updates it on its own\n- Lists fade at their edges instead of ending in a cut, and a long list shows a thin track while it moves\n- The title of a page stays in place while its rows scroll\n- \"This device\" opens a page of choices with the one in use checked, instead of stepping through them on each press"
           }
         }
       }
