@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-07T10:26:00Z",
+  "generated": "2026-12-07T10:40:11Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.15",
+          "version": "32.87.16",
           "released": "2026-12-07",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.15",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.16",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247715,
+              "versionCode": 247716,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.15/Laterna-32.87.15-armeabi-v7a.apk",
-                  "sha256": "da8f51acbcc551944dfe095c180a07fba08aaf7b59be2d04d67df780b5c8835e",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.16/Laterna-32.87.16-armeabi-v7a.apk",
+                  "sha256": "88e4c003f29a945b49da4610d7194ace143aeefb18bf015579eea676a7e02e2e",
                   "size": 63829726
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.15/Laterna-32.87.15-arm64-v8a.apk",
-                  "sha256": "06923ff64c34dc23b34b5c5257c2e5352a94b6d5ab4d3cb8f7c15ff3e06c4898",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.16/Laterna-32.87.16-arm64-v8a.apk",
+                  "sha256": "66cf7b57412d708d286ed31111474cfa2beeb3afd8a29e44fa5229b1b0707122",
                   "size": 74446746
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.15/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.16/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Player: the frosted glass is darker, as dark as Home's over its night scene, and frosted the first time the controls come up"
+            "en": "- Player: the button groups are frosted the first time the controls come up, and stay frosted while they are small with the focus on the bar"
           }
         }
       }
