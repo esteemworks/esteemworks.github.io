@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-06T22:59:41Z",
+  "generated": "2026-12-07T01:32:29Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.22.0",
-          "released": "2026-12-06",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.22.0",
+          "version": "0.23.0",
+          "released": "2026-12-07",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.23.0",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 50,
+              "versionCode": 51,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.22.0/Andito-0.22.0.apk",
-                  "sha256": "88bd0ac5f43769c6b2fe4c837b330c8261abfa1763a33d3ef26c38204c08cbcc",
-                  "size": 3727351
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.23.0/Andito-0.23.0.apk",
+                  "sha256": "9f37d4631b42d4f3efd18d02ecedc3fc9498c326cbfd858ec51a5438a43d1505",
+                  "size": 3741663
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.22.0/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.23.0/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- All sixteen pictures have depth, as chosen on the canvas (\"paper with depth\"): the same paper scenes, now with near, middle and far. Far planes take on the air of the hour and grow lighter and simpler, the farthest are a little soft, near ones stay sharp. The sun, the moon and their rings are as soft as what stands in front of them, so nothing sharp sits behind something blurred\n- The scenes show depth themselves: things grow smaller with distance, there are more planes, framing pieces stand in the bottom corners and what stands on the ground casts a shadow. Woods has five rows of trees down to a far hill line, a near bank with stones, a path and ferns; Lisboa steps down in terraces to the river, with the near houses at the sides; Skyline has a river in front; Coast has small hotels and palms down the shore and a lifeguard hut; Cumulus a third balloon, Tide a far sail and a buoy, Orbit a near moon, Koi fish deep down in the pond\n- The light follows the time of day in every picture: low on the left in the morning, high by day, low on the right in the evening, the moon at night. Coast's sun used to stand in one place\n- The clock stays easy to read in the light hours on every picture\n- A picture that is shown for the first time no longer holds up the home screen: the screen stands at once on the picture's base color, and the picture fades in as soon as it is drawn"
+            "en": "- Andito keeps itself up to date: every 6 hours it looks for a new version on GitHub, checks it as before, and installs it while the TV rests, with the screen off or the screen saver on, never while you use the home screen. No question on Android 12 and later. Where the TV insists on asking, the update waits under About with the reason. \"Update automatically\" under About switches it off. With the EsteemWorks app manager on the TV, the manager installs Andito's updates as before\n- The list of all apps fades into its glass under the head as well, as the settings do, instead of ending at a hard edge while it scrolls\n- The small music mark on a favorite keeps its beat on TVs whose animations run at another speed"
           }
         }
       }
