@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-07T10:40:11Z",
+  "generated": "2026-12-07T11:48:32Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.16",
+          "version": "32.87.17",
           "released": "2026-12-07",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.16",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.17",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247716,
+              "versionCode": 247717,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.16/Laterna-32.87.16-armeabi-v7a.apk",
-                  "sha256": "88e4c003f29a945b49da4610d7194ace143aeefb18bf015579eea676a7e02e2e",
-                  "size": 63829726
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.17/Laterna-32.87.17-armeabi-v7a.apk",
+                  "sha256": "6e9d535fe8362576fb11888e3ceeeb193b15b26745e5e1c94edf36f0c52ad705",
+                  "size": 63829730
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.16/Laterna-32.87.16-arm64-v8a.apk",
-                  "sha256": "66cf7b57412d708d286ed31111474cfa2beeb3afd8a29e44fa5229b1b0707122",
-                  "size": 74446746
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.17/Laterna-32.87.17-arm64-v8a.apk",
+                  "sha256": "dc71709f3d149f4b03a0164ff00c847507258b56d758a91e55fbbfa48d612692",
+                  "size": 74446750
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.16/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.17/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Player: the button groups are frosted the first time the controls come up, and stay frosted while they are small with the focus on the bar"
+            "en": "- Player: the glass is never clear over the video. Its frost loads first, and until it has come the glass is dark instead of a light tint"
           }
         }
       }
