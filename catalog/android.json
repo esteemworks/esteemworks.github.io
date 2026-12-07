@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-07T10:04:49Z",
+  "generated": "2026-12-07T10:26:00Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.14",
+          "version": "32.87.15",
           "released": "2026-12-07",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.14",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.15",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247714,
+              "versionCode": 247715,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.14/Laterna-32.87.14-armeabi-v7a.apk",
-                  "sha256": "189951adcc8c52a9e1d265cf2ee0755a21f8d7595786a59acfc585cdfef4da34",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.15/Laterna-32.87.15-armeabi-v7a.apk",
+                  "sha256": "da8f51acbcc551944dfe095c180a07fba08aaf7b59be2d04d67df780b5c8835e",
                   "size": 63829726
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.14/Laterna-32.87.14-arm64-v8a.apk",
-                  "sha256": "d4f8bc011ac4ee8a3551ea925ce528134c42cfde6537f571d629cae709666c42",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.15/Laterna-32.87.15-arm64-v8a.apk",
+                  "sha256": "06923ff64c34dc23b34b5c5257c2e5352a94b6d5ab4d3cb8f7c15ff3e06c4898",
                   "size": 74446746
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.14/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.15/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Player: all its glass is frosted, the pane under the rows, the button groups, tooltips and menus. Over a video there is nothing to blur, so the video's thumbnail, blurred, shows through the glass, as Home's glass shows its scene. The pane used to dim the moving picture only and read as clear glass\n- Player: the veil under the open controls is a step deeper, so the text stands out more from the video"
+            "en": "- Player: the frosted glass is darker, as dark as Home's over its night scene, and frosted the first time the controls come up"
           }
         }
       }
