@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-07T12:45:18Z",
+  "generated": "2026-12-08T16:26:25Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.23.0",
-          "released": "2026-12-07",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.23.0",
+          "version": "0.23.1",
+          "released": "2026-12-08",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.23.1",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 51,
+              "versionCode": 52,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.23.0/Andito-0.23.0.apk",
-                  "sha256": "9f37d4631b42d4f3efd18d02ecedc3fc9498c326cbfd858ec51a5438a43d1505",
-                  "size": 3741663
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.23.1/Andito-0.23.1.apk",
+                  "sha256": "9201108cdc384e3c6d745396411ec1388e6bfebe0beb51a25ab48debf96a52c2",
+                  "size": 3749887
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.23.0/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.23.1/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- Andito keeps itself up to date: every 6 hours it looks for a new version on GitHub, checks it as before, and installs it while the TV rests, with the screen off or the screen saver on, never while you use the home screen. No question on Android 12 and later. Where the TV insists on asking, the update waits under About with the reason. \"Update automatically\" under About switches it off. With the EsteemWorks app manager on the TV, the manager installs Andito's updates as before\n- The list of all apps fades into its glass under the head as well, as the settings do, instead of ending at a hard edge while it scrolls\n- The small music mark on a favorite keeps its beat on TVs whose animations run at another speed"
+            "en": "- Privacy and Licenses can be read to their end with the remote: Down scrolls the text step by step, Up at its top goes back to the head. Kit piece ReadingPane version 1\n- The privacy notice names the look for updates as it is since 0.23.0: every 6 hours, while Update automatically is on"
           }
         }
       }
