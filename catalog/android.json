@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-08T19:31:56Z",
+  "generated": "2026-12-08T20:24:25Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.22",
+          "version": "32.87.23",
           "released": "2026-12-08",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.22",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.23",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247722,
+              "versionCode": 247723,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.22/Laterna-32.87.22-armeabi-v7a.apk",
-                  "sha256": "c258ea425dd8508bfac3cd03f29c141bd61d9a33cfa8be13ef054e91400327d2",
-                  "size": 63882042
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.23/Laterna-32.87.23-armeabi-v7a.apk",
+                  "sha256": "cf20491c26f566f9bba4162accd4d32ddd9597c5eec678e539736e6453045f14",
+                  "size": 63886138
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.22/Laterna-32.87.22-arm64-v8a.apk",
-                  "sha256": "869c70b23cd9b1d896d3d6815e524bb260c342cf4f4fe0e426f8a81f6744d0c4",
-                  "size": 74499062
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.23/Laterna-32.87.23-arm64-v8a.apk",
+                  "sha256": "da41bfc0db44687261165505726d34ca23242ca4c85c746722a2b4fe76451bb2",
+                  "size": 74503158
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.22/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.23/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Light mode: light glass and dark text as in Andito, with a day picture behind it. Under Settings, Laterna, \"Light and dark\" chooses Like Andito (the default while Andito is installed), With the sun, Light or Dark. The change shows at once, the old look fading into the new one\n- Every background has its day: the lanterns and the lanterns in depth by day, the magic lantern in both forms as a matinee with the house lights up\n- The player and anything over a video stay dark, and so does an OLED background in every mode\n- New background \"Plain\", without a picture, as Andito's: a few arcs of almost the same grey with a breath of the accent, light or dark with the mode, and as \"Plain, OLED\" in black with fine arcs in the accent"
+            "en": "- Player: the likes, the dislikes and the channel's subscribers are back, on a quiet line of their own under channel, chapter, views and date, the likes and dislikes behind the thin thumbs of the buttons\n- Comments: the thumb, the reply arrow and the heart stand level with their numbers instead of hanging below them"
           }
         }
       }
