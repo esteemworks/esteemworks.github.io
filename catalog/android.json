@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-08T17:02:58Z",
+  "generated": "2026-12-08T17:25:33Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.19",
+          "version": "32.87.20",
           "released": "2026-12-08",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.19",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.20",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247719,
+              "versionCode": 247720,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.19/Laterna-32.87.19-armeabi-v7a.apk",
-                  "sha256": "61af91562aff554608fa76f068b0442020ae63d2271078567e59060dd2bb6b8f",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.20/Laterna-32.87.20-armeabi-v7a.apk",
+                  "sha256": "00406009ca838cd9692ac3f0446bf7b5f991043fd8cc322ce277f232dae0bd74",
                   "size": 63837918
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.19/Laterna-32.87.19-arm64-v8a.apk",
-                  "sha256": "c4a16e2d9602e0bd5b5a7f8c0953ad4589390399d02705978370a025c420a571",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.20/Laterna-32.87.20-arm64-v8a.apk",
+                  "sha256": "0760d688fd5a6c5000a98fbb2e9a161a86c38c6f4c03b035c9647534925a21c3",
                   "size": 74454938
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.19/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.20/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Long texts (a video's description, Privacy and notices) are read to their end: Down and Up scroll by a page, the scroll track shows where you are, and OK opens the topmost link or time code in sight. Text that fits takes no focus\n- Kit piece `ReadingPane` version 1"
+            "en": "- Search: OK on a suggestion, one from your history too, searches at once, also after a first search. Before, the focus fell into the field and the search stopped until it was started from the keyboard"
           }
         }
       }
