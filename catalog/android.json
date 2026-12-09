@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-09T13:34:08Z",
+  "generated": "2026-12-09T14:03:18Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.23",
-          "released": "2026-12-08",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.23",
+          "version": "32.87.24",
+          "released": "2026-12-09",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.24",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247723,
+              "versionCode": 247724,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.23/Laterna-32.87.23-armeabi-v7a.apk",
-                  "sha256": "cf20491c26f566f9bba4162accd4d32ddd9597c5eec678e539736e6453045f14",
-                  "size": 63886138
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.24/Laterna-32.87.24-armeabi-v7a.apk",
+                  "sha256": "bc4b96024a762ff315adbea4618f9d7156addf9f9d23fdb088ef60ad07827da5",
+                  "size": 63887486
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.23/Laterna-32.87.23-arm64-v8a.apk",
-                  "sha256": "da41bfc0db44687261165505726d34ca23242ca4c85c746722a2b4fe76451bb2",
-                  "size": 74503158
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.24/Laterna-32.87.24-arm64-v8a.apk",
+                  "sha256": "bb88a245f3687c958eda567f2f32942dda278b6de293a2378d31133fa8d8c747",
+                  "size": 74504506
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.23/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.24/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Player: the likes, the dislikes and the channel's subscribers are back, on a quiet line of their own under channel, chapter, views and date, the likes and dislikes behind the thin thumbs of the buttons\n- Comments: the thumb, the reply arrow and the heart stand level with their numbers instead of hanging below them"
+            "en": "- Notch: a small size, flatter and with smaller type. Under Settings, Laterna, Notch, \"Size\" chooses Normal or Small, and a change shows at once, also while a video plays"
           }
         }
       }
