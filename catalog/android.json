@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-09T14:03:18Z",
+  "generated": "2026-12-09T14:37:50Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.24",
+          "version": "32.87.25",
           "released": "2026-12-09",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.24",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.25",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247724,
+              "versionCode": 247725,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.24/Laterna-32.87.24-armeabi-v7a.apk",
-                  "sha256": "bc4b96024a762ff315adbea4618f9d7156addf9f9d23fdb088ef60ad07827da5",
-                  "size": 63887486
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.25/Laterna-32.87.25-armeabi-v7a.apk",
+                  "sha256": "307749c5c8a8544aeb87a89dd9d707ecbf3a72d80868607f362d9a75da4a085a",
+                  "size": 63928702
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.24/Laterna-32.87.24-arm64-v8a.apk",
-                  "sha256": "bb88a245f3687c958eda567f2f32942dda278b6de293a2378d31133fa8d8c747",
-                  "size": 74504506
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.25/Laterna-32.87.25-arm64-v8a.apk",
+                  "sha256": "5ea63f80156157915a35415553372992017898e92574667ef37511b311472742",
+                  "size": 74545722
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.24/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.25/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Notch: a small size, flatter and with smaller type. Under Settings, Laterna, Notch, \"Size\" chooses Normal or Small, and a change shows at once, also while a video plays"
+            "en": "- Light mode: the symbols of the settings and the EsteemWorks name under About are dark on the light glass instead of white on white"
           }
         }
       }
