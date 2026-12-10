@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T01:39:21Z",
+  "generated": "2026-12-10T20:09:33Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.27",
+          "version": "32.87.28",
           "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.27",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.28",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247727,
+              "versionCode": 247728,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.27/Laterna-32.87.27-armeabi-v7a.apk",
-                  "sha256": "044a11f22f23abaadf8c7162ce1d44990b124c36d9b7a9d214ef5208f779378a",
-                  "size": 63971598
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.28/Laterna-32.87.28-armeabi-v7a.apk",
+                  "sha256": "32db87bea1503521d4e2a2d9f493377aecf51d60d1fa735c4486b2958a104a4a",
+                  "size": 63981246
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.27/Laterna-32.87.27-arm64-v8a.apk",
-                  "sha256": "b0becb85160143b44716a6dab07f5b081a036b82c5f4f291206508c9478706f7",
-                  "size": 74588618
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.28/Laterna-32.87.28-arm64-v8a.apk",
+                  "sha256": "eead0d5aeacb7a3761ec47938cbc92426dbebaf8c0aac3e2f1af8d19b53c082b",
+                  "size": 74598266
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.27/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.28/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Notch in the overview: it tells the time and the date in place of the clock in the bar, and beside them what the card with the focus does not show: the channel with its picture and subscribers, a video's likes and dislikes, how long a live has run and how many watch it. On the home page, in the search and on a channel's page\n- Under Settings, Laterna, Notch, \"In the player\" and \"In the overview\" each have their own switch and their own left and right side. The overview's notch is off until it is switched on\n- The date is a switch of its own, \"Show the date\", and stands beside the time. A side that showed the date is free now and the switch is on\n- Subscribers read short: \"613K subs\"\n- A channel the notch has met shows its picture on its cards at once"
+            "en": "- Notch in the overview: when the focus leaves the cards (the bar, the section drawer, a menu), it shows only the time and the date. Back on a card, its facts return\n- The facts of the cards around the focus are loaded ahead, a few at a time and the nearest first, so the notch and the channel pictures on the cards are there at once\n- Under Settings, Laterna, Notch, \"In the overview\", \"Card facts stay\" chooses how long a card's facts show: 3, 5, 7 or 10 seconds, or while the card has the focus\n- The notch keeps one depth like a real cutout, in the overview and in the player alike, so it no longer grows downwards when a video opens. Only its size changes it\n- On a TV that scales the picture up, nothing behind the notch shows above it in the overview either"
           }
         }
       }
