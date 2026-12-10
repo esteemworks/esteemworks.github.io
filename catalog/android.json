@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T22:46:34Z",
+  "generated": "2026-12-10T23:23:34Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.33",
+          "version": "32.87.34",
           "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.33",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.34",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247733,
+              "versionCode": 247734,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.33/Laterna-32.87.33-armeabi-v7a.apk",
-                  "sha256": "8148ce7e543f398a2b01f1e8398266c60bdef9e2cdccf6174a78032db79bac7e",
-                  "size": 63997682
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.34/Laterna-32.87.34-armeabi-v7a.apk",
+                  "sha256": "31b4fd90a3f1c625c3035be08829b25bad8d8f3ba09fcde29fc0cc35fbb778cf",
+                  "size": 64016914
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.33/Laterna-32.87.33-arm64-v8a.apk",
-                  "sha256": "e52be2d2b6f3a11069274723e996a483ae501fc9b97af8d189e6dc38252ef99e",
-                  "size": 74614702
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.34/Laterna-32.87.34-arm64-v8a.apk",
+                  "sha256": "8bdcb02f8b5b77a72259df1f10f6a6d8d129ab9ed662fe613a9445b1a8826442",
+                  "size": 74633934
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.33/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.34/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- On a channel's videos (Channels, a channel's page) the views and the age stand on one line in the soft colour. SmartTube leaves the channel's name out there, and Laterna had put the views in its place, in the accent; only a video of two channels still named a channel there"
+            "en": "- Channels shows which channel the videos belong to: the chosen channel keeps a ring in the accent around its picture, with room to it and the glow of the rail's current section, and its name in full light. With the focus on the channel the ring glides into a bar left of the row, as the drawer marks its section\n- With the focus on a channel in Channels the notch shows the channel and its subscribers, taken from one of its videos\n- The list of Channels starts with a field to search the channels (no longer called a filter) and beside it a tile to sort them: Default, Newest upload, Unseen first, Alphabetical. Newest upload orders the channels by the subscriptions feed. Field and tile are flat surfaces on the glass, with the rows' focus plate, and the menu is as wide as they are\n- The channel list has a track of its own, and the videos' track lies inside the glass's right edge between its top and the screen's foot, no longer over the cards and cut at both ends\n- On Channels the scene in the glass stays still while the head shrinks or grows; it went along with the glass and jumped back afterwards\n- In the drawer the section one leaves goes back to the soft strength at once; its name stayed light until the focus had passed over it"
           }
         }
       }
