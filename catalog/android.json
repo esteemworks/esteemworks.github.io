@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T20:56:53Z",
+  "generated": "2026-12-10T20:57:20Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.23.2",
-          "released": "2026-12-09",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.23.2",
+          "version": "0.24.0",
+          "released": "2026-12-10",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.24.0",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 53,
+              "versionCode": 54,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.23.2/Andito-0.23.2.apk",
-                  "sha256": "57d38a088142a8185c329a60029312e342609639fec87a99d3aba60c744db449",
-                  "size": 3755911
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.24.0/Andito-0.24.0.apk",
+                  "sha256": "4a6803e89f8f3c6911791f1177569281bf00d9d2dcb67e3fe64882c6eb70e008",
+                  "size": 3758723
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.23.2/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.24.0/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- Now playing shows music that Spotify plays on another device, a phone or a speaker, with \"on another device\" under the title. Such an app tells only the piece, not whether it is paused, so the chip stays until the piece would be over and goes by itself when no next one follows\n- Kit piece ReadingPane version 2: links in a text can be chosen one by one. Andito's texts have none, nothing changes to see"
+            "en": "- A found update shows with a small point in the accent on the settings in the bar, and on \"About Andito\" inside, which names the version (\"0.24.0 ready\"). The point goes as soon as the update is installed"
           }
         }
       }
