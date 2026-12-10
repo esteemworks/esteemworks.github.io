@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T22:27:03Z",
+  "generated": "2026-12-10T22:32:18Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.32",
+          "version": "32.87.33",
           "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.32",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.33",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247732,
+              "versionCode": 247733,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.32/Laterna-32.87.32-armeabi-v7a.apk",
-                  "sha256": "935eccbf8a3e27a373f7d8f155f6c190d9a0d1f09ed9aa82c2c269ce47037644",
-                  "size": 63997678
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.33/Laterna-32.87.33-armeabi-v7a.apk",
+                  "sha256": "8148ce7e543f398a2b01f1e8398266c60bdef9e2cdccf6174a78032db79bac7e",
+                  "size": 63997682
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.32/Laterna-32.87.32-arm64-v8a.apk",
-                  "sha256": "a221420f3fa92454c25f8a23812b9d25018c9af4e5bf257b5516d8d673b10394",
-                  "size": 74614698
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.33/Laterna-32.87.33-arm64-v8a.apk",
+                  "sha256": "e52be2d2b6f3a11069274723e996a483ae501fc9b97af8d189e6dc38252ef99e",
+                  "size": 74614702
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.32/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.33/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Channels lies on the shelf of glass as Home does: the channel list is its left column and the videos stand beside it, instead of both lying on the scene. What rolls up stops at the glass's top edge, and the lists no longer slide sideways when the focus moves between them"
+            "en": "- On a channel's videos (Channels, a channel's page) the views and the age stand on one line in the soft colour. SmartTube leaves the channel's name out there, and Laterna had put the views in its place, in the accent; only a video of two channels still named a channel there"
           }
         }
       }
