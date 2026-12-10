@@ -11,6 +11,11 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      rebuild_pages:
+        description: "Ask Pages for a new build first, also when it serves the catalog already"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -60,6 +65,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           want=$(git show HEAD:catalog/android.json | jq -S 'del(.generated)')
+          if [[ "${{ inputs.rebuild_pages }}" == "true" ]]; then
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq '"Pages build requested: " + .status'
+          fi
           for try in $(seq 1 15); do
             # A changing query passes GitHub's cache of 10 minutes.
             got=$(curl -fsS "https://esteemworks.github.io/catalog/android.json?check=$(date +%s%N)" | jq -S 'del(.generated)' || true)
@@ -69,7 +77,7 @@ jobs:
             fi
             if (( try % 3 == 0 )); then
               echo "Pages still serves an older catalog: asking for a new build"
-              gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || true
+              gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq '"Pages build requested: " + .status' || true
             fi
             sleep 60
           done
