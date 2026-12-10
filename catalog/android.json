@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T00:24:46Z",
+  "generated": "2026-12-10T01:39:21Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.26",
+          "version": "32.87.27",
           "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.26",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.27",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247726,
+              "versionCode": 247727,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.26/Laterna-32.87.26-armeabi-v7a.apk",
-                  "sha256": "29fbd3cd4cef877b4c69074ba0cb6ee5b4c0040c6a08980855f0c6fae28444d1",
-                  "size": 63949978
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.27/Laterna-32.87.27-armeabi-v7a.apk",
+                  "sha256": "044a11f22f23abaadf8c7162ce1d44990b124c36d9b7a9d214ef5208f779378a",
+                  "size": 63971598
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.26/Laterna-32.87.26-arm64-v8a.apk",
-                  "sha256": "abc71004b7cf23accba13c1f403889d794410316c0b399015ea3d96e8445d64c",
-                  "size": 74566998
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.27/Laterna-32.87.27-arm64-v8a.apk",
+                  "sha256": "b0becb85160143b44716a6dab07f5b081a036b82c5f4f291206508c9478706f7",
+                  "size": 74588618
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.26/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.27/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Top bar with Andito's measures: 88 high, 40 from the top and the right edge, the points 72 with 4 between. The point with the focus names itself, its name coming out beside the symbol, instead of a tooltip\n- The account sits in the bar between the notifications and the settings, its picture as big as the symbols; OK opens the account's settings\n- The clock stands in a glass of its own right of the bar, the time and the short date beside each other\n- The section list is a drawer at the left edge: closed it lies flush against the edge, with the focus it slides out with the names left of the symbols. It is as high as its entries need and stays in the middle of the screen; Right closes it\n- While the drawer is open, what lies on the page and in the bar fades and the screen takes a light tint; the glass stays milky, and the drawer casts a clearer shadow\n- A section's menu (hold OK or the menu key) opens beside its entry as a small menu instead of the sheet from the right; Move up and Move down keep the page shown and the menu goes along with the entry. Home stays first and cannot be moved\n- The app's name beside the page title fades in when the head grows back\n- Rows that scroll up no longer show past the rounded upper corners of the glass"
+            "en": "- Notch in the overview: it tells the time and the date in place of the clock in the bar, and beside them what the card with the focus does not show: the channel with its picture and subscribers, a video's likes and dislikes, how long a live has run and how many watch it. On the home page, in the search and on a channel's page\n- Under Settings, Laterna, Notch, \"In the player\" and \"In the overview\" each have their own switch and their own left and right side. The overview's notch is off until it is switched on\n- The date is a switch of its own, \"Show the date\", and stands beside the time. A side that showed the date is free now and the switch is on\n- Subscribers read short: \"613K subs\"\n- A channel the notch has met shows its picture on its cards at once"
           }
         }
       }
