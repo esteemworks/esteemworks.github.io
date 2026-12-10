@@ -2,8 +2,9 @@
 # tools/build_catalog.py, and commits only when something changed, so GitHub Pages serves it under
 # esteemworks.github.io/catalog/. The builder's source and tests live in esteemworks/app-manager, folder catalog/.
 #
-# Hourly instead of a signal from every app's release: a release workflow could only start this one with a token
-# that reaches across repositories, and that token would have to live in every app. An hour's delay costs nothing.
+# Every app's release starts it as its last step, with the organization secret CATALOG_DISPATCH, a token that may only
+# start workflows here (STANDARD.md, section 11). The hourly schedule is the fallback: GitHub starts it only about twice
+# a day, so on its own a release waited up to half a day before a manager saw it (10.12.2026, Laterna 32.87.28).
 name: Catalog
 
 on:
