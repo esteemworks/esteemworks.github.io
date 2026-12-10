@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T22:32:18Z",
+  "generated": "2026-12-10T22:46:34Z",
   "apps": [
     {
       "id": "andito",
@@ -62,9 +62,9 @@
       "repository": "esteemworks/app-manager",
       "releases": {
         "stable": {
-          "version": "0.1.8",
-          "released": "2026-12-08",
-          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.8",
+          "version": "0.1.9",
+          "released": "2026-12-10",
+          "page": "https://github.com/esteemworks/app-manager/releases/tag/v0.1.9",
           "builds": [
             {
               "tags": [
@@ -72,23 +72,23 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.apps",
-              "versionCode": 9,
+              "versionCode": 10,
               "minSdk": 28,
               "certificateSha256": "e935c07eec4d13b6882dc5a45ece89a79dbd16cdb233fc4d832ee8f079312690",
               "replaces": [],
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.8/EsteemWorks-0.1.8.apk",
-                  "sha256": "0e7062dc89831498abfd177b3848f67eb5f4765f1055be386194de44853ac2fa",
-                  "size": 2429767
+                  "url": "https://github.com/esteemworks/app-manager/releases/download/v0.1.9/EsteemWorks-0.1.9.apk",
+                  "sha256": "56fdaadf99b8d20d2d821874ec706139f8d03cb995c146e5ddafc00af1f24ecf",
+                  "size": 2429871
                 }
               ],
-              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.8/EsteemWorks-banner.png"
+              "banner": "https://github.com/esteemworks/app-manager/releases/download/v0.1.9/EsteemWorks-banner.png"
             }
           ],
           "notes": {
-            "en": "- \"What's new\" opens a page of its own, and the remote reads a long text there to its end: Down moves on by a screen less one line, so no line is skipped, and leaves at the end\n- Kit piece `ReadingPane` version 1"
+            "en": "- A check, by hand or on its own, reads the catalog from the server, not from GitHub's cache of up to 10 minutes: a new release shows at once"
           }
         }
       }
