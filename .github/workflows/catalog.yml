@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: catalog
@@ -49,3 +50,28 @@ jobs:
           git add catalog
           git commit -m "Catalog: $(jq '.apps | length' catalog/android.json) apps for Android"
           git push
+
+      # A commit is not yet what the managers read: GitHub Pages builds and deploys it on its own, and that deployment
+      # can fail on GitHub's side (10.12.2026, Laterna 32.87.33: "Failed to create deployment (status: 500)"; the
+      # catalog stayed on 32.87.32 until the deployment was run again by hand). So every run, also one that changed
+      # nothing, checks what Pages serves and asks for a new build until it serves the catalog of the repository.
+      - name: Make sure Pages serves it
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          want=$(git show HEAD:catalog/android.json | jq -S 'del(.generated)')
+          for try in $(seq 1 15); do
+            # A changing query passes GitHub's cache of 10 minutes.
+            got=$(curl -fsS "https://esteemworks.github.io/catalog/android.json?check=$(date +%s%N)" | jq -S 'del(.generated)' || true)
+            if [[ "$got" == "$want" ]]; then
+              echo "Pages serves the catalog"
+              exit 0
+            fi
+            if (( try % 3 == 0 )); then
+              echo "Pages still serves an older catalog: asking for a new build"
+              gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || true
+            fi
+            sleep 60
+          done
+          echo "::error::Pages still serves an older catalog after 15 minutes"
+          exit 1
