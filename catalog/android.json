@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T20:33:25Z",
+  "generated": "2026-12-10T20:56:53Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.29",
+          "version": "32.87.30",
           "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.29",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.30",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247729,
+              "versionCode": 247730,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.29/Laterna-32.87.29-armeabi-v7a.apk",
-                  "sha256": "b72fbb18f91451ec8153c58820a1b87f6619ade97e1b9a43cd97325a4e180575",
-                  "size": 63981246
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.30/Laterna-32.87.30-armeabi-v7a.apk",
+                  "sha256": "c6fa489928bfa050e5a17e6524a5d78da175329b75be782e7dd60e76365bb1b7",
+                  "size": 63993582
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.29/Laterna-32.87.29-arm64-v8a.apk",
-                  "sha256": "815bcc4b7609756ed83db485f271073e2b01a3043d33d7079c3f99273b1b999e",
-                  "size": 74598266
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.30/Laterna-32.87.30-arm64-v8a.apk",
+                  "sha256": "da5387d29bf26384f3c623885c43e9ef5df06b47a2c0fd2500935c71b7ad328e",
+                  "size": 74610602
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.29/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.30/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Up from the open section drawer into the bar closes the drawer: the page and the bar come back to full light and the bar is used as usual, instead of moving through a greyed bar beside the open drawer\n- A release starts the catalog at once, so the app manager finds it within minutes instead of hours"
+            "en": "- Long titles read on: on the card with the focus a cut title moves up a line at a time after a second and comes back, the player's title runs sideways while it is shown, and so do a channel's name on its card and the heads of menus and sheets\n- Holding OK on a card, a search suggestion or a sign-in row lights it softly inside its round corners instead of Leanback's grey circle, which grew past the card and was cut off by the next one\n- The head of a video's menu stands as far from the top of the glass as from its sides\n- The scroll track in sheets and in the section drawer ends before the round corners instead of running out of the lower corner"
           }
         }
       }
