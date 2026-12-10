@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T20:57:20Z",
+  "generated": "2026-12-10T21:54:51Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.30",
+          "version": "32.87.31",
           "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.30",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.31",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247730,
+              "versionCode": 247731,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.30/Laterna-32.87.30-armeabi-v7a.apk",
-                  "sha256": "c6fa489928bfa050e5a17e6524a5d78da175329b75be782e7dd60e76365bb1b7",
-                  "size": 63993582
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.31/Laterna-32.87.31-armeabi-v7a.apk",
+                  "sha256": "c4572fc4eaa5b487675678431b0a585d79930745d88ab5671cee5e9f5d6d3d2a",
+                  "size": 63997678
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.30/Laterna-32.87.30-arm64-v8a.apk",
-                  "sha256": "da5387d29bf26384f3c623885c43e9ef5df06b47a2c0fd2500935c71b7ad328e",
-                  "size": 74610602
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.31/Laterna-32.87.31-arm64-v8a.apk",
+                  "sha256": "34c30d560f9b1dba523866b587ca3b8b43c1de93e5e760835e9d1a3935c3f45e",
+                  "size": 74614698
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.30/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.31/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Long titles read on: on the card with the focus a cut title moves up a line at a time after a second and comes back, the player's title runs sideways while it is shown, and so do a channel's name on its card and the heads of menus and sheets\n- Holding OK on a card, a search suggestion or a sign-in row lights it softly inside its round corners instead of Leanback's grey circle, which grew past the card and was cut off by the next one\n- The head of a video's menu stands as far from the top of the glass as from its sides\n- The scroll track in sheets and in the section drawer ends before the round corners instead of running out of the lower corner"
+            "en": "- The channel list under Channels shows each channel as a row of the menus: its picture round, its name beside it, a soft plate on the row with the focus and a point in the accent where there is something new, instead of SmartTube's grey bars\n- A channel's page has the bar of the start page at the upper right: search, notifications, account, settings and the clock. Up from the videos leads into it, and the videos come back into place\n- A channel's page shows the channel's picture also when it was opened from a video or a link, as long as Laterna has met the channel before\n- The comments sheet has the scroll track of the other sheets, clear of the round corners, and its rows the menus' plate"
           }
         }
       }
