@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-09T14:37:50Z",
+  "generated": "2026-12-10T00:24:46Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.25",
-          "released": "2026-12-09",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.25",
+          "version": "32.87.26",
+          "released": "2026-12-10",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.26",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247725,
+              "versionCode": 247726,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.25/Laterna-32.87.25-armeabi-v7a.apk",
-                  "sha256": "307749c5c8a8544aeb87a89dd9d707ecbf3a72d80868607f362d9a75da4a085a",
-                  "size": 63928702
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.26/Laterna-32.87.26-armeabi-v7a.apk",
+                  "sha256": "29fbd3cd4cef877b4c69074ba0cb6ee5b4c0040c6a08980855f0c6fae28444d1",
+                  "size": 63949978
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.25/Laterna-32.87.25-arm64-v8a.apk",
-                  "sha256": "5ea63f80156157915a35415553372992017898e92574667ef37511b311472742",
-                  "size": 74545722
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.26/Laterna-32.87.26-arm64-v8a.apk",
+                  "sha256": "abc71004b7cf23accba13c1f403889d794410316c0b399015ea3d96e8445d64c",
+                  "size": 74566998
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.25/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.26/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Light mode: the symbols of the settings and the EsteemWorks name under About are dark on the light glass instead of white on white"
+            "en": "- Top bar with Andito's measures: 88 high, 40 from the top and the right edge, the points 72 with 4 between. The point with the focus names itself, its name coming out beside the symbol, instead of a tooltip\n- The account sits in the bar between the notifications and the settings, its picture as big as the symbols; OK opens the account's settings\n- The clock stands in a glass of its own right of the bar, the time and the short date beside each other\n- The section list is a drawer at the left edge: closed it lies flush against the edge, with the focus it slides out with the names left of the symbols. It is as high as its entries need and stays in the middle of the screen; Right closes it\n- While the drawer is open, what lies on the page and in the bar fades and the screen takes a light tint; the glass stays milky, and the drawer casts a clearer shadow\n- A section's menu (hold OK or the menu key) opens beside its entry as a small menu instead of the sheet from the right; Move up and Move down keep the page shown and the menu goes along with the entry. Home stays first and cannot be moved\n- The app's name beside the page title fades in when the head grows back\n- Rows that scroll up no longer show past the rounded upper corners of the glass"
           }
         }
       }
