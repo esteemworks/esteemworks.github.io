@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T20:09:33Z",
+  "generated": "2026-12-10T20:33:25Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.28",
+          "version": "32.87.29",
           "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.28",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.29",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247728,
+              "versionCode": 247729,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.28/Laterna-32.87.28-armeabi-v7a.apk",
-                  "sha256": "32db87bea1503521d4e2a2d9f493377aecf51d60d1fa735c4486b2958a104a4a",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.29/Laterna-32.87.29-armeabi-v7a.apk",
+                  "sha256": "b72fbb18f91451ec8153c58820a1b87f6619ade97e1b9a43cd97325a4e180575",
                   "size": 63981246
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.28/Laterna-32.87.28-arm64-v8a.apk",
-                  "sha256": "eead0d5aeacb7a3761ec47938cbc92426dbebaf8c0aac3e2f1af8d19b53c082b",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.29/Laterna-32.87.29-arm64-v8a.apk",
+                  "sha256": "815bcc4b7609756ed83db485f271073e2b01a3043d33d7079c3f99273b1b999e",
                   "size": 74598266
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.28/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.29/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Notch in the overview: when the focus leaves the cards (the bar, the section drawer, a menu), it shows only the time and the date. Back on a card, its facts return\n- The facts of the cards around the focus are loaded ahead, a few at a time and the nearest first, so the notch and the channel pictures on the cards are there at once\n- Under Settings, Laterna, Notch, \"In the overview\", \"Card facts stay\" chooses how long a card's facts show: 3, 5, 7 or 10 seconds, or while the card has the focus\n- The notch keeps one depth like a real cutout, in the overview and in the player alike, so it no longer grows downwards when a video opens. Only its size changes it\n- On a TV that scales the picture up, nothing behind the notch shows above it in the overview either"
+            "en": "- Up from the open section drawer into the bar closes the drawer: the page and the bar come back to full light and the bar is used as usual, instead of moving through a greyed bar beside the open drawer\n- A release starts the catalog at once, so the app manager finds it within minutes instead of hours"
           }
         }
       }
