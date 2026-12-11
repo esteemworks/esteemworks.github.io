@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-11T14:56:29Z",
+  "generated": "2026-12-11T15:19:37Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.36",
+          "version": "32.87.37",
           "released": "2026-12-11",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.36",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.37",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247736,
+              "versionCode": 247737,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.36/Laterna-32.87.36-armeabi-v7a.apk",
-                  "sha256": "1c3f3b50574681f4d2c7f0822b1c61d43186700bd8ada2751ba95c9c3b4c41a6",
-                  "size": 64044526
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.37/Laterna-32.87.37-armeabi-v7a.apk",
+                  "sha256": "f91df995bd3b24eda3359c14a3c1960e94fe75a5c2e00a050b911e9b95a20fe3",
+                  "size": 64044530
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.36/Laterna-32.87.36-arm64-v8a.apk",
-                  "sha256": "712a7b70f83e5e76137dcc7eb979238df224c5bfb16fee1d31a58768db3a4f11",
-                  "size": 74661546
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.37/Laterna-32.87.37-arm64-v8a.apk",
+                  "sha256": "7015ed87c31a5969ad36d8bb437e2d96eade22e6f9a69e569351b4770a15be3b",
+                  "size": 74661550
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.36/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.37/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- A channel's page has its controls in the head, under the channel's name: Subscribe in the accent, or Subscribed with the accent's check; while subscribed the bell with YouTube's choices (All, Personalized, None, the one in use checked); a tile that searches the channel, whose results come as the first row with the focus on them; a tile that sorts its videos. Left and right stay in the row\n- SmartTube's row of search and sorting above a channel's videos is gone in Laterna's look: Up from the videos slid the page down onto it and left an empty band. Up now goes to the controls in the head, and on into the top bar\n- A channel's page shows the channel's banner at its top, at the screen's width, fading into a color of the banner, which takes the scene's place. A veil of that color lies behind the name and the controls as far as they reach, so they read on any banner. A switch under Look turns it off\n- The head names the channel by its own videos' facts: a video shared with other channels no longer gives it the double name (\"Need To Know and 4 more\"), and the subscribers show even when the page was opened from a video"
+            "en": "- A channel's head sits against the glass's top edge instead of in the middle of its band: the notch hanging from the screen's top covered the top of a long name\n- The focus coming into the head's controls from the top bar or from the videos lands on Subscribe, the row's first control, not on the control nearest to where it came from"
           }
         }
       }
