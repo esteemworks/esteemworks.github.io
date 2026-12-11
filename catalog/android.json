@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-10T23:23:34Z",
+  "generated": "2026-12-11T12:33:55Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.34",
-          "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.34",
+          "version": "32.87.35",
+          "released": "2026-12-11",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.35",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247734,
+              "versionCode": 247735,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.34/Laterna-32.87.34-armeabi-v7a.apk",
-                  "sha256": "31b4fd90a3f1c625c3035be08829b25bad8d8f3ba09fcde29fc0cc35fbb778cf",
-                  "size": 64016914
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.35/Laterna-32.87.35-armeabi-v7a.apk",
+                  "sha256": "f885f5e26446f5402ee3a48841e3e87b2a9412b3a975d73185141a6ea5708e21",
+                  "size": 64021054
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.34/Laterna-32.87.34-arm64-v8a.apk",
-                  "sha256": "8bdcb02f8b5b77a72259df1f10f6a6d8d129ab9ed662fe613a9445b1a8826442",
-                  "size": 74633934
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.35/Laterna-32.87.35-arm64-v8a.apk",
+                  "sha256": "c15d1ce2e2849f43e357fd9b4e8c8cc24f2ffb593b75f6f613d275b54b41bce5",
+                  "size": 74638074
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.34/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.35/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Channels shows which channel the videos belong to: the chosen channel keeps a ring in the accent around its picture, with room to it and the glow of the rail's current section, and its name in full light. With the focus on the channel the ring glides into a bar left of the row, as the drawer marks its section\n- With the focus on a channel in Channels the notch shows the channel and its subscribers, taken from one of its videos\n- The list of Channels starts with a field to search the channels (no longer called a filter) and beside it a tile to sort them: Default, Newest upload, Unseen first, Alphabetical. Newest upload orders the channels by the subscriptions feed. Field and tile are flat surfaces on the glass, with the rows' focus plate, and the menu is as wide as they are\n- The channel list has a track of its own, and the videos' track lies inside the glass's right edge between its top and the screen's foot, no longer over the cards and cut at both ends\n- On Channels the scene in the glass stays still while the head shrinks or grows; it went along with the glass and jumped back afterwards\n- In the drawer the section one leaves goes back to the soft strength at once; its name stayed light until the focus had passed over it"
+            "en": "- The chosen channel's ring in Channels has its glow, a soft light in the accent around it, as the rail's current section has\n- The notch on Channels follows the focus: on a channel's row it shows the channel's subscribers, on the videos beside the list each video's facts. It no longer kept the first video's, and after another channel was chosen it no longer stayed empty or showed the first video of the new channel while the focus was still on its row\n- On Channels what rolls up fades out at the glass's top edge, in the list of channels and among the videos\n- With the videos rolled down the head of Channels stays small when the focus goes back to the channel list; it grew again although the videos were still rolled\n- The notch has its page under Look in Laterna's settings, no longer under Player: it shows in the overview too"
           }
         }
       }
