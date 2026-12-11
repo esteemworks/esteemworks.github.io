@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-11T21:45:45Z",
+  "generated": "2026-12-11T22:15:04Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.38",
+          "version": "32.87.39",
           "released": "2026-12-11",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.38",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.39",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247738,
+              "versionCode": 247739,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.38/Laterna-32.87.38-armeabi-v7a.apk",
-                  "sha256": "3670642d1dd00f54af490cfb5bf3d8096c55ebd31dca4d397024f53ea9d32842",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.39/Laterna-32.87.39-armeabi-v7a.apk",
+                  "sha256": "442d9b8377bbcdac65c64c61efd8ef9c3edb0041eec7d8b9149ef06214ad96e5",
                   "size": 64048622
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.38/Laterna-32.87.38-arm64-v8a.apk",
-                  "sha256": "a0a2a952db91bfe0aadc5117b458cd51671c47ddd077582bc362c8cc0219c8ce",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.39/Laterna-32.87.39-arm64-v8a.apk",
+                  "sha256": "db37d66027fa621d94c39fca4e86b3081d13cb89855c90d95ac3e26c3ca92a18",
                   "size": 74665642
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.38/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.39/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Soft shadows and glows fade out fully: each was cut straight at the distance of its blur, where it still had about a twentieth of its strength (most visible as a line above a focused card's glow)\n- The channel picture's shadow is whole: the screen cut it straight at the left\n- The settings sheet has its shadow along the left again, and the shadow under the top bar and the clock is no longer cut flat at their foot\n- Sign in and Add device: the shadows of the code's panel and of the actions' sheet are no longer cut by the frame around them\n- A focused card's glow reaches up past its row's frame toward the heading"
+            "en": "- A channel page's first row heading stands as far under the glass's edge as Home's: the page now aligns its rows as Home does (it stood 20 px higher)\n- Grids (Subscriptions, History, Playlists) start where Home's rows start, 56 in from the glass, instead of centring four columns 14 px further in\n- Channels: the list and the videos start 56 in from the glass and 56 below its top, as the other shelves' contents; the channels follow each other 8 apart, as the rail's sections, instead of 30"
           }
         }
       }
