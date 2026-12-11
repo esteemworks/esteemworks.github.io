@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-11T12:33:55Z",
+  "generated": "2026-12-11T14:56:29Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.35",
+          "version": "32.87.36",
           "released": "2026-12-11",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.35",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.36",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247735,
+              "versionCode": 247736,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.35/Laterna-32.87.35-armeabi-v7a.apk",
-                  "sha256": "f885f5e26446f5402ee3a48841e3e87b2a9412b3a975d73185141a6ea5708e21",
-                  "size": 64021054
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.36/Laterna-32.87.36-armeabi-v7a.apk",
+                  "sha256": "1c3f3b50574681f4d2c7f0822b1c61d43186700bd8ada2751ba95c9c3b4c41a6",
+                  "size": 64044526
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.35/Laterna-32.87.35-arm64-v8a.apk",
-                  "sha256": "c15d1ce2e2849f43e357fd9b4e8c8cc24f2ffb593b75f6f613d275b54b41bce5",
-                  "size": 74638074
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.36/Laterna-32.87.36-arm64-v8a.apk",
+                  "sha256": "712a7b70f83e5e76137dcc7eb979238df224c5bfb16fee1d31a58768db3a4f11",
+                  "size": 74661546
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.35/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.36/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- The chosen channel's ring in Channels has its glow, a soft light in the accent around it, as the rail's current section has\n- The notch on Channels follows the focus: on a channel's row it shows the channel's subscribers, on the videos beside the list each video's facts. It no longer kept the first video's, and after another channel was chosen it no longer stayed empty or showed the first video of the new channel while the focus was still on its row\n- On Channels what rolls up fades out at the glass's top edge, in the list of channels and among the videos\n- With the videos rolled down the head of Channels stays small when the focus goes back to the channel list; it grew again although the videos were still rolled\n- The notch has its page under Look in Laterna's settings, no longer under Player: it shows in the overview too"
+            "en": "- A channel's page has its controls in the head, under the channel's name: Subscribe in the accent, or Subscribed with the accent's check; while subscribed the bell with YouTube's choices (All, Personalized, None, the one in use checked); a tile that searches the channel, whose results come as the first row with the focus on them; a tile that sorts its videos. Left and right stay in the row\n- SmartTube's row of search and sorting above a channel's videos is gone in Laterna's look: Up from the videos slid the page down onto it and left an empty band. Up now goes to the controls in the head, and on into the top bar\n- A channel's page shows the channel's banner at its top, at the screen's width, fading into a color of the banner, which takes the scene's place. A veil of that color lies behind the name and the controls as far as they reach, so they read on any banner. A switch under Look turns it off\n- The head names the channel by its own videos' facts: a video shared with other channels no longer gives it the double name (\"Need To Know and 4 more\"), and the subscribers show even when the page was opened from a video"
           }
         }
       }
