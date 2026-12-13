@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-13T16:50:04Z",
+  "generated": "2026-12-13T17:29:58Z",
   "apps": [
     {
       "id": "andito",
@@ -16,9 +16,9 @@
       "repository": "esteemworks/andito",
       "releases": {
         "stable": {
-          "version": "0.24.0",
-          "released": "2026-12-10",
-          "page": "https://github.com/esteemworks/andito/releases/tag/v0.24.0",
+          "version": "0.24.1",
+          "released": "2026-12-13",
+          "page": "https://github.com/esteemworks/andito/releases/tag/v0.24.1",
           "builds": [
             {
               "tags": [
@@ -26,7 +26,7 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.andito",
-              "versionCode": 54,
+              "versionCode": 55,
               "minSdk": 28,
               "certificateSha256": "6a1b667b4ec059291f323f4595b5378cd0b202be12fe603db4c198c880e29794",
               "replaces": [
@@ -35,16 +35,16 @@
               "files": [
                 {
                   "abi": "universal",
-                  "url": "https://github.com/esteemworks/andito/releases/download/v0.24.0/Andito-0.24.0.apk",
-                  "sha256": "4a6803e89f8f3c6911791f1177569281bf00d9d2dcb67e3fe64882c6eb70e008",
-                  "size": 3758723
+                  "url": "https://github.com/esteemworks/andito/releases/download/v0.24.1/Andito-0.24.1.apk",
+                  "sha256": "d99a25f3a05b2a6e56297014e22edd4f06effe85e66dc863e42e331143d85184",
+                  "size": 3759259
                 }
               ],
-              "banner": "https://github.com/esteemworks/andito/releases/download/v0.24.0/Andito-banner.png"
+              "banner": "https://github.com/esteemworks/andito/releases/download/v0.24.1/Andito-banner.png"
             }
           ],
           "notes": {
-            "en": "- A found update shows with a small point in the accent on the settings in the bar, and on \"About Andito\" inside, which names the version (\"0.24.0 ready\"). The point goes as soon as the update is installed"
+            "en": "- The glass of the clock no longer flashes bright for a moment while you move through a menu over a moving picture (seen with Shapes on Glow). The glass of each moment is now finished aside and taken over in one step"
           }
         }
       }
