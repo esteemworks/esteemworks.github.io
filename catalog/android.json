@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-13T17:41:32Z",
+  "generated": "2026-12-13T23:00:39Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.42",
+          "version": "32.87.43",
           "released": "2026-12-13",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.42",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.43",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247742,
+              "versionCode": 247743,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.42/Laterna-32.87.42-armeabi-v7a.apk",
-                  "sha256": "b9ca5bbde0c30714a4d1e0433840153110fa4b2ee2cb69c30967ab4a8fb46819",
-                  "size": 64092598
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.43/Laterna-32.87.43-armeabi-v7a.apk",
+                  "sha256": "6d71c0efe43bec0f87c361f3f7d0e432a0f0579b924550aefa0e88b41ac3594a",
+                  "size": 64094294
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.42/Laterna-32.87.42-arm64-v8a.apk",
-                  "sha256": "1b6994ee0bf81e734c6a18d55308cb5bb2cdb609b88ccaaf04a7cbbabcbd932f",
-                  "size": 74709618
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.43/Laterna-32.87.43-arm64-v8a.apk",
+                  "sha256": "876f0fc3d8a6651306ef90f9118aceef0a86c0b3c27d0601500c218238a999fb",
+                  "size": 74711314
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.42/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.43/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- The remote's YouTube button can open Laterna, also where YouTube or the TV's own home screen is switched off and the button did nothing: Settings, Laterna, Remote, YouTube button. Off until switched on. A small accessibility service of Laterna's own takes that one button and passes every other key on at once; it reads nothing on the screen and is switched on once in the TV's accessibility settings. The remote of the Dynalink Google TV stick is known, any other remote's button is learned once\n- The same page measures how much later keys arrive with the service on, 20 presses without it and 20 with it. When keys reach the service late in daily use, it stops taking keys by itself and the page says when and why"
+            "en": "- The YouTube button's service checks itself: the settings ask the system whether it really runs, and say \"Running\", \"Off\" or \"Blocked by the TV\". Learning no longer says no button came when the service never started\n- Where the TV keeps the service from starting (TCL's app boot guard, other makers' autostart guards), Laterna brings it up itself when it starts: it wakes the service's own process first, then switches the service off and on, and tries again up to three times. It needs WRITE_SECURE_SETTINGS, given once over adb\n- `tools/Setup-Device.ps1` sets a TV up once for Laterna and Andito, whatever its maker: WRITE_SECURE_SETTINGS, every known autostart switch, no battery limits, then a check that each switched-on service runs. `-Undo` takes it back"
           }
         }
       }
