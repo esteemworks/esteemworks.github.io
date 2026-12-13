@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-11T22:41:16Z",
+  "generated": "2026-12-13T16:50:04Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.40",
-          "released": "2026-12-11",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.40",
+          "version": "32.87.41",
+          "released": "2026-12-13",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.41",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247740,
+              "versionCode": 247741,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.40/Laterna-32.87.40-armeabi-v7a.apk",
-                  "sha256": "6ab1a67ec373375e540ae6e843d587fd8cdaf37f217f2378fffca2f06d781c9e",
-                  "size": 64049738
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.41/Laterna-32.87.41-armeabi-v7a.apk",
+                  "sha256": "8789f260e25b8fa2bd824315b3add84482c2353d257ad63f8e95e36fb173398e",
+                  "size": 64049642
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.40/Laterna-32.87.40-arm64-v8a.apk",
-                  "sha256": "d7044f45827845478d4ebdf3e5cd5b824eded97a7a871a6ca3f12c289e2430e5",
-                  "size": 74666758
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.41/Laterna-32.87.41-arm64-v8a.apk",
+                  "sha256": "8ad296a5637f9f63a210319206761cdf7c0ec2b6ab344d5f57a2a07561eddabc",
+                  "size": 74666662
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.40/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.41/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- Cards in rows keep two lines for their title, as in grids: under a short title the channel and the facts stood higher than beside it\n- The settings' pages below the first carry the sheet's back button before their title (72, radius 20); Up from the first row reaches it, OK goes back a page\n- The search field is 72 high like the other search fields (filter tile 56, microphone 44, text 32) and stands 56 under the glass's top like every shelf's content (it was 100 high, 36 under)\n- The chevron at the end of a settings row ends where the switches end (11 px short before)"
+            "en": "- A section name too long for the open drawer (German \"Wiedergabelisten\" and the like) reads on with Laterna's own ticker while its entry has the focus: a second's wait, then it glides inside its box with faded edges and back. SmartTube's endless marquee drew its moving copy without a clip and ran out over the symbol and past the glass"
           }
         }
       }
