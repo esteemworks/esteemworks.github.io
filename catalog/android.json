@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "os": "android",
-  "generated": "2026-12-13T23:00:39Z",
+  "generated": "2026-12-21T21:47:50Z",
   "apps": [
     {
       "id": "andito",
@@ -106,9 +106,9 @@
       "repository": "esteemworks/Laterna",
       "releases": {
         "stable": {
-          "version": "32.87.43",
-          "released": "2026-12-13",
-          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.43",
+          "version": "32.87.44",
+          "released": "2026-12-21",
+          "page": "https://github.com/esteemworks/Laterna/releases/tag/v32.87.44",
           "builds": [
             {
               "tags": [
@@ -116,29 +116,29 @@
                 "google-tv"
               ],
               "package": "io.github.esteemworks.laterna",
-              "versionCode": 247743,
+              "versionCode": 247744,
               "minSdk": 28,
               "certificateSha256": "026542a5379e7d654f076c8a44433ff80484947aeeb0a8581ee2b5bf82d154bc",
               "replaces": [],
               "files": [
                 {
                   "abi": "armeabi-v7a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.43/Laterna-32.87.43-armeabi-v7a.apk",
-                  "sha256": "6d71c0efe43bec0f87c361f3f7d0e432a0f0579b924550aefa0e88b41ac3594a",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.44/Laterna-32.87.44-armeabi-v7a.apk",
+                  "sha256": "f1d90e39dd3558a33a5aef9e509a8699d5634098d3f3e93e85ec1302303c2ec5",
                   "size": 64094294
                 },
                 {
                   "abi": "arm64-v8a",
-                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.43/Laterna-32.87.43-arm64-v8a.apk",
-                  "sha256": "876f0fc3d8a6651306ef90f9118aceef0a86c0b3c27d0601500c218238a999fb",
+                  "url": "https://github.com/esteemworks/Laterna/releases/download/v32.87.44/Laterna-32.87.44-arm64-v8a.apk",
+                  "sha256": "6ac53d54421508daa9aabd227da811bcd076ade41db4194a9484662c54228548",
                   "size": 74711314
                 }
               ],
-              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.43/Laterna-banner.png"
+              "banner": "https://github.com/esteemworks/Laterna/releases/download/v32.87.44/Laterna-banner.png"
             }
           ],
           "notes": {
-            "en": "- The YouTube button's service checks itself: the settings ask the system whether it really runs, and say \"Running\", \"Off\" or \"Blocked by the TV\". Learning no longer says no button came when the service never started\n- Where the TV keeps the service from starting (TCL's app boot guard, other makers' autostart guards), Laterna brings it up itself when it starts: it wakes the service's own process first, then switches the service off and on, and tries again up to three times. It needs WRITE_SECURE_SETTINGS, given once over adb\n- `tools/Setup-Device.ps1` sets a TV up once for Laterna and Andito, whatever its maker: WRITE_SECURE_SETTINGS, every known autostart switch, no battery limits, then a check that each switched-on service runs. `-Undo` takes it back"
+            "en": "- Laterna for older devices, first of all Fire TV sticks with Fire OS 6 (Android 7.1): an APK of its own, `Laterna-32.87.44-legacy.apk`, with the same look. It looks for its own updates, loads them and offers them at the bell; Android before 12 asks once before it installs one\n- Nothing changes for Android 9 and later"
           }
         }
       }
